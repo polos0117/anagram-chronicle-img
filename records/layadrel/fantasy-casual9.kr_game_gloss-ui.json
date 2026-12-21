@@ -1,0 +1,75 @@
+{
+ "atelier": "anagram",
+ "card": "layadrel",
+ "id": "layadrel",
+ "cut": "casual9",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss",
+ "ref": "layadrel_fantasy_kr_game_gloss_main.webp",
+ "ref_sha256": "7533a012b8aeddb1eca546d8221bc792e7382c2eb69df7ff03385482756370e7",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "velvet"
+  },
+  "era": "now",
+  "place": "ul_convenience_store",
+  "ofam": "subculture",
+  "item": "grunge",
+  "posture": "walk",
+  "support": "none",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "down",
+  "use": "camera_carry",
+  "legs": "walk_stride",
+  "gaze": "horizon",
+  "time": "past_midnight",
+  "season": "spring",
+  "light": "top",
+  "spot": "low_small",
+  "depth": "layered",
+  "expr": "",
+  "preset": "walk_away",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "ear",
+  "hide": true,
+  "wtouch": [
+   "circlet",
+   "braid_ribbon"
+  ],
+  "vary": 3,
+  "placeParts": {
+   "core": "a 24-hour convenience store past midnight",
+   "layout": "at the window bar",
+   "details": [
+    "rows of snacks and bottled drinks",
+    "a magazine rack with blank covers",
+    "a coffee machine"
+   ]
+  }
+ },
+ "file": "layadrel_fantasy_kr_game_gloss_casual9.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a wolf-eared knight-protector of the cold northern woods, who carries a pair of sister swords and gives one away to those she trusts, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a 24-hour convenience store past midnight, at the window bar — rows of snacks and bottled drinks, a magazine rack with blank covers and a coffee machine.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: grunge — an oversized plaid flannel tied at the waist over a slip dress and combat boots; styled with rich, light-catching velvet, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. Small touches of her world: a thin circlet of braided silver wire and a ribbon threaded through a braid. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: walking.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; back to the camera; camera at her eye level; seen from behind — her head, shoulders, back and hips all face away from the camera in one line, no twist at the waist; her face and chest are not shown, and any skin the outfit reveals shows only from behind (shoulders, open back, the backs of her legs); she is small in the lower part of the frame, the place rising above her; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — on the image's right side, since her back is to the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament, the object held close against her side, not pushed toward the camera.\nLEFT HAND: her own left arm hangs relaxed at her side — on the image's left side, since her back is to the camera.\nPROP: with her own right hand she carries a brass-bound memory glass that keeps a captured image by its grip at her side; it is all she holds.\nLEGS: mid-stride, one heel lifting.\nGAZE: she looks toward the far distance.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (an oversized pauldron sculpted as a wolf's head with emerald eyes) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a deep felted hood pulled over her head hides her wolf ears and a long travelling skirt falls over her tail. Her wolf ears and wolf tail stay tucked away out of sight except one small giveaway: the cream tip of her tail peeking out below the hem. The people around her notice nothing.\nHEAD ORNAMENT: her headpiece from the attached image (a delicate gold laurel circlet with an emerald drop) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a matched pair of slender longswords with ornate gilded hilts, one blade traced with softly glowing gold runes and the other with silver runes) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-21",
+ "record": "records/layadrel/fantasy-casual9.kr_game_gloss-ui.json",
+ "read": {
+  "usage": 0,
+  "otherWorlds": {}
+ },
+ "model": "gpt-image-2.6-sunburst",
+ "by": "api",
+ "sha256": "5b2534e9142f6980995a0c8c8fb6d8e187a1c5eeb018bffeb04acf7eacba04f5",
+ "registered": "2026-12-21"
+}
