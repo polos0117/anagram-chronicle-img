@@ -1,0 +1,76 @@
+{
+ "atelier": "anagram",
+ "card": "layadrel",
+ "id": "layadrel",
+ "cut": "casual7",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss",
+ "ref": "layadrel_mecha_kr_game_gloss_main.webp",
+ "ref_sha256": "284a86a0d23748803102900edcfc3b0445b17025703a3578ee1da32b31f7b611",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "hair_ribbon"
+  },
+  "era": "now",
+  "place": "dr_clock_plain",
+  "ofam": "streetwear",
+  "item": "sw_anorak",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "low",
+  "right": "chest_hand",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "night_out",
+  "light": "side",
+  "depth": "flat",
+  "expr": "soft_smile",
+  "preset": "collarbone_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "wrist",
+  "wtouch": [
+   "mag_clip",
+   "comm_cuff"
+  ],
+  "wcol": true,
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "a white plain of giant stopped clocks sunk in pale sand",
+   "layout": "beside a clock face",
+   "details": [
+    "scattered gears",
+    "a pocket watch"
+   ]
+  }
+ },
+ "file": "layadrel_mecha_kr_game_gloss_casual7.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — a wolf-eared shield-unit commander of a frontier militia covenant, whose armour links her whole column into one shield, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: a dream of her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future — the place below is a dreamscape, calm and softly impossible, made of her world's materials and lit by its own gentle light.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a white plain of giant stopped clocks sunk in pale sand, beside a clock face — scattered gears and a pocket watch.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a half-zip pullover anorak over sleek leggings; styled with a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — dark jade green and cream with bright gold lines and teal-white shield, violet eyes and deep teal hair. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: each piece is remade as off-duty crew wear in the same cut — seamless fitted knit, a soft-shell panel at the shoulder or hip, colour-coded piping and magnetic clasps instead of buttons. Small touches of her world: a magnetic hair clip in her ship's colour and a slim comm cuff on her wrist. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera slightly below, looking up at her; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nMOMENT: one hand rests lightly on her collarbone.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks into the camera.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a broad rounded shoulder shield with a hand-painted wolf's-head emblem) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nBODY: her black wolf ears and wolf tail stay exactly as in the attached image — a pair of large black wolf ears with silver-white inner fur on top of her head, each fitted with a small gold sensor clip, and a full, fluffy black wolf tail with a silver-white tip and a slim jade-green stabiliser ring near its base.\nHEAD ORNAMENT: her headpiece from the attached image (a slim gold visor band) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a matched pair of slender high-frequency blades with gold hilts) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset.",
+ "date": "2026-12-21",
+ "record": "records/layadrel/mecha-casual7.kr_game_gloss-ui.json",
+ "read": {
+  "usage": 0,
+  "otherWorlds": {
+   "fantasy": 11
+  }
+ },
+ "model": "gpt-image-2.6-sunburst",
+ "by": "api",
+ "sha256": "bc3368e1f412962acd9471bded267478ae74724cf78ea670c9e2521240e3c06e",
+ "registered": "2026-12-21"
+}

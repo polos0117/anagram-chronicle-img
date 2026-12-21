@@ -1,0 +1,103 @@
+{
+ "atelier": "anagram",
+ "card": "layadrel",
+ "id": "layadrel",
+ "cut": "casual5",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss",
+ "ref": "layadrel_mecha_kr_game_gloss_main.webp",
+ "ref_sha256": "284a86a0d23748803102900edcfc3b0445b17025703a3578ee1da32b31f7b611",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ul_crosswalk_crowd",
+  "ofam": "game_cosplay",
+  "item": "gc_idol__sailor_stage",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "arm_heart",
+  "left": "arm_heart",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "commute_pm",
+  "event": "hide_peek",
+  "season": "summer",
+  "light": "dappled",
+  "spot": "right_third",
+  "depth": "flat",
+  "cosplay": {
+   "source": "game",
+   "game": "fate_grand_order",
+   "character": "Chiron",
+   "cut": "idol",
+   "round": 1,
+   "outfit": {
+    "key": "gc_idol__sailor_stage",
+    "design": "cosplay.idol.sailor_stage",
+    "ko": "크롭 재킷 + 플리츠 미니",
+    "en": "a fitted cropped stage jacket over a bralette, a pleated mini skirt and knee boots",
+    "features": [
+     "act_stage",
+     "allure",
+     "cleavage",
+     "collar",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "roleplay",
+     "item": "sailor_stage"
+    }
+   }
+  },
+  "expr": "mischievous",
+  "preset": "arm_heart_waist",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "placeParts": {
+   "core": "a busy crosswalk at night",
+   "layout": "on the island between the lanes",
+   "details": [
+    "open umbrellas",
+    "steam rising from a street vent"
+   ]
+  }
+ },
+ "file": "layadrel_mecha_kr_game_gloss_casual5.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — a wolf-eared shield-unit commander of a frontier militia covenant, whose armour links her whole column into one shield, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a busy crosswalk at night, on the island between the lanes — open umbrellas and steam rising from a street vent.\nEVENT — the picture is about this instant, caught mid-way: she is hiding flat against a pillar, peeking round its edge with one eye and pressing a hand over her mouth to hold back a smile.\nSeason: high summer — hot air and strong sunlight.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a daring adult cosplay of Chiron from Fate/Grand Order, reinterpreted as a fitted cropped stage jacket over a bralette, a pleated mini skirt and knee boots; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Chiron's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: narrowed sparkling eyes, one brow up, closed-lip grin pushed to one side. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nBODY: her black wolf ears and wolf tail stay exactly as in the attached image — a pair of large black wolf ears with silver-white inner fur on top of her head, each fitted with a small gold sensor clip, and a full, fluffy black wolf tail with a silver-white tip and a slim jade-green stabiliser ring near its base.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset.",
+ "date": "2026-12-21",
+ "record": "records/layadrel/mecha-casual5.kr_game_gloss-ui.json",
+ "read": {
+  "usage": 0,
+  "otherWorlds": {
+   "fantasy": 11
+  }
+ },
+ "model": "gpt-image-2.6-sunburst",
+ "by": "api",
+ "generation": {
+  "cosplay": {
+   "source": "game",
+   "game": "fate_grand_order",
+   "character": "Chiron",
+   "cut": "idol"
+  }
+ },
+ "sha256": "e81ae0d2099d0b8575d023342bdd46fc63eeac12a137f4fb23c24e5c13fd8057",
+ "registered": "2026-12-21"
+}
