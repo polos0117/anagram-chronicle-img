@@ -1,0 +1,71 @@
+{
+ "atelier": "anagram",
+ "card": "domnawen",
+ "id": "domnawen",
+ "cut": "casual3",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss_25",
+ "ref": "domnawen_fantasy_kr_game_gloss_25_main.webp",
+ "ref_sha256": "d42d6432d4ec14b3498d3b1e9fc6de9cb9d697fc28a59a676aba93c119ae4b92",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "textured_swim"
+  },
+  "era": "now",
+  "place": "street_bike_path",
+  "ofam": "swimwear",
+  "item": "sw_dive_longsleeve",
+  "posture": "ride_seat",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "turn_side",
+  "camera": "high",
+  "right": "handle_both",
+  "left": "handle_both",
+  "use": "",
+  "legs": "",
+  "gaze": "up",
+  "turn": "right",
+  "time": "midday",
+  "moment": "grass_skirt",
+  "season": "autumn",
+  "cityWeather": "drizzle",
+  "hair": "half_up",
+  "light": "back",
+  "spot": "right_third",
+  "depth": "deep",
+  "expr": "half_smile",
+  "preset": "saddle_sit",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "ear",
+  "wtouch": [
+   "berry_lips",
+   "gem_ring"
+  ],
+  "wcol": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "domnawen_fantasy_kr_game_gloss_25_casual3.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a bear-eared tyrant queen of the western marches, who seized a throne by force and rules beneath black lanterns, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a riverside cycle path with a parked bicycle, a low stone wall and reeds along the water.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nHair: her hair worn half-up, half-down — the top section tied back, the rest falling loose — same colour and length as the attached image.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nSmall moment: a few blades of grass cling to the hem of her clothes.\nOutfit: a long-sleeve high-neck dive swimsuit with a large oval cut-out across the back; styled with a textured crinkle swim fabric, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — sand gold, black iron and ruby red, with copper eyes and chocolate-brown hair. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. For this outfit: swimwear is a bathing set for a spring pool — silk or fine-knit wool pieces tied with cords at the hips and neck, edged with embroidered waves and small shell or pearl beads. Small touches of her world: faintly berry-stained lips and a touch of kohl and a ring of twisted copper set with a small gem. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: seated on the saddle of the parked bike, one foot down on the ground.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body facing the camera; head turned so the tip of her nose points toward the right of the frame; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: both hands hold the handlebars in front of her.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks up at the sky.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (black iron pauldrons set with eye-shaped rubies) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nBODY: her round bear ears and bear tail stay exactly as in the attached image — round bear ears on top of her head hung with ruby earrings, and a short bear tail with a gold ring.\nHEAD ORNAMENT: her headpiece from the attached image (rubies and gold chains dressed through her high-piled hair) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a jewelled short sword set with seven star-like gems along the blade, each gem glowing) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-22",
+ "record": "records/domnawen/fantasy-casual3.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 480,
+  "otherWorlds": {}
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "claude-session",
+ "sha256": "1ab5cb4842c6b13c86cb8a4c0d37826b564b215cec9084a3f5747545334822b7",
+ "registered": "2026-12-22"
+}

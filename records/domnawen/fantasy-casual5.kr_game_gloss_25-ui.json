@@ -1,0 +1,83 @@
+{
+ "atelier": "anagram",
+ "card": "domnawen",
+ "id": "domnawen",
+ "cut": "casual5",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss_25",
+ "ref": "domnawen_fantasy_kr_game_gloss_25_main.webp",
+ "ref_sha256": "d42d6432d4ec14b3498d3b1e9fc6de9cb9d697fc28a59a676aba93c119ae4b92",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_fantasy_sky_ferry",
+  "ofam": "game_cosplay",
+  "item": "gc_faithful",
+  "posture": "jump_up",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "tilt",
+  "camera": "low",
+  "right": "wave",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_left",
+  "turn": "left",
+  "time": "dawn",
+  "season": "winter",
+  "cityWeather": "fog",
+  "light": "back",
+  "spot": "low_small",
+  "depth": "deep",
+  "cosplay": {
+   "source": "game",
+   "game": "genshin_impact",
+   "character": "Mavuika",
+   "cut": "faithful",
+   "round": 1
+  },
+  "expr": "relieved",
+  "preset": "jump_up_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "the deck of a sky ferry moored at a floating island, clouds drifting below the hull",
+   "layout": "on the raised stern deck",
+   "details": [
+    "a carved wooden railing",
+    "a ship's wheel"
+   ]
+  }
+ },
+ "file": "domnawen_fantasy_kr_game_gloss_25_casual5.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a bear-eared tyrant queen of the western marches, who seized a throne by force and rules beneath black lanterns, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: the deck of a sky ferry moored at a floating island, clouds drifting below the hull, on the raised stern deck — a carved wooden railing and a ship's wheel.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: morning fog after a cold, clear night.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Mavuika from Genshin Impact — the costume's recognisable colours and parts, cut as the costume as designed — a faithful replica, nothing shortened or opened, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Mavuika's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: caught at the top of a joyful jump, both feet off the ground and her knees tucked up behind her, hair lifting.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, facing the left of the frame, so her own left side is toward the camera; head tilted slightly; camera slightly below, looking up at her; she is small in the lower part of the frame, the place rising above her; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: one hand is raised beside her face, waving.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the left of the frame.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nBODY: her round bear ears and bear tail stay exactly as in the attached image — round bear ears on top of her head hung with ruby earrings, and a short bear tail with a gold ring.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-22",
+ "record": "records/domnawen/fantasy-casual5.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 480,
+  "otherWorlds": {}
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "claude-session",
+ "generation": {
+  "cosplay": {
+   "source": "game",
+   "game": "genshin_impact",
+   "character": "Mavuika",
+   "cut": "faithful"
+  }
+ },
+ "sha256": "93bca04d9545219135897e5e2239fae38c4bd85faffc29cf0cfcc6f00faa176c",
+ "registered": "2026-12-22"
+}
