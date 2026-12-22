@@ -1,0 +1,80 @@
+{
+ "atelier": "anagram",
+ "card": "shien",
+ "id": "shien",
+ "cut": "casual6",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss_25",
+ "ref": "shien_mecha_kr_game_gloss_25_main.webp",
+ "ref_sha256": "62f7660048825757ebfe3fee697b374d9e8c66cbce46243978e86875a9a07130",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain",
+   "placement": "tonal_layers"
+  },
+  "era": "now",
+  "place": "wd_mecha_med_lounge",
+  "ofam": "costume",
+  "item": "moon_priestess",
+  "posture": "half_kneel",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "popcorn_eat",
+  "legs": "",
+  "gaze": "",
+  "turn": "left",
+  "time": "past_midnight",
+  "season": "rainy",
+  "light": "low_warm",
+  "spot": "right_third",
+  "depth": "flat",
+  "view": "foreground",
+  "situ": "slit",
+  "expr": "candid",
+  "preset": "half_kneel_both",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "bag",
+  "worn": true,
+  "wtouch": [
+   "id_tag",
+   "matte_flick"
+  ],
+  "vary": 3,
+  "placeParts": {
+   "core": "the medical bay's waiting lounge, calm and white",
+   "layout": "by a row of seats along the wall",
+   "details": [
+    "a tall potted fern",
+    "a water dispenser with paper cups"
+   ]
+  }
+ },
+ "file": "shien_mecha_kr_game_gloss_25_casual6.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — an elven tactical command pilot of the coastal forests, a strategist who reads heat and weather and paints false worlds with light, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: the medical bay's waiting lounge, calm and white, by a row of seats along the wall — a tall potted fern and a water dispenser with paper cups.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a moon priestess costume — a white draped one-shoulder gown with silver bangles and a moonstone circlet; right now — the slit or wrap of her skirt has fallen open along one thigh with her movement, baring that leg up to the hip line; the fabric stays in place, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. Small touches of her world: a dog-tag style ID pendant without readable text and a clean matte finish and a thin coloured eyeliner flick. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: kneeling on one knee, the other foot planted flat in front of her.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she pops a piece from a glowing ring-handled tub of flavoured popcorn into her mouth — her own right hand brings a piece to her lips, her own left hand holds the tub.\nEXPRESSION: an unposed in-between expression, mouth caught mid-shape, brows natural.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (small rounded white shoulder plates with glowing star emblems) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nBODY: her long pointed ears stay exactly as in the attached image — long pointed elf ears showing through her hair, each fitted with a slim gold comm cuff with a tiny star-shaped status light.\nHEAD ORNAMENT: her headpiece from the attached image (a slim gold headset band with a small sensor eye at one temple) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a command terminal shaped like a folding fan of white feather-shaped heat-sink fins on a gold spine) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (small rounded white shoulder plates with glowing star emblems) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset.",
+ "date": "2026-12-22",
+ "record": "records/shien/mecha-casual6.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 168,
+  "otherWorlds": {
+   "fantasy": 11
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "claude-session",
+ "sha256": "3cc21cc6b3cad3ad92663e3e61d112d7f6c8a1e64928cccd69b3a641e47f3d2a",
+ "registered": "2026-12-22"
+}
