@@ -1,0 +1,76 @@
+{
+ "atelier": "anagram",
+ "card": "lutfiel",
+ "id": "lutfiel",
+ "cut": "casual7",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss_25",
+ "ref": "lutfiel_fantasy_kr_game_gloss_25_main.webp",
+ "ref_sha256": "f1efcecd753dab28bdd2b7953d872c6106002e12efe89ab9e3eacc292c86d8b0",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "knit",
+   "fit": "oversized",
+   "layer": "apron",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "window_seat",
+  "ofam": "homewear",
+  "item": "sleep_shirt",
+  "posture": "recline",
+  "support": "back_lounger",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "turn_side",
+  "camera": "low",
+  "right": "behind_head",
+  "left": "natural",
+  "use": "",
+  "legs": "knee_up",
+  "gaze": "horizon",
+  "turn": "left",
+  "time": "commute_am",
+  "moment": "bedhead",
+  "season": "rainy",
+  "light": "dappled",
+  "spot": "left_third",
+  "depth": "layered",
+  "color": "dusty",
+  "shade": "clay_pink",
+  "situ": "strap",
+  "expr": "wistful",
+  "preset": "recline_top",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "wrist",
+  "wtouch": [
+   "dried_flower",
+   "rune_cuff"
+  ],
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "lutfiel_fantasy_kr_game_gloss_25_casual7.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a sylvan chain-sorceress of the lake country, a sly tactician who binds ships and fortunes together, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a cushioned window seat in a tower room, piled with pillows and a knitted throw, daylight on the leaded panes and a stack of leather-bound books beside it.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: one stubborn strand of her hair sticks up from sleep.\nOutfit: a loose off-shoulder sleep shirt — in soft clay pink; the outfit colour reads clearly at first glance; styled with a soft fine-knit texture, a relaxed oversized fit and a simple linen apron tied over it; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. For this outfit: loungewear is a soft linen chemise with short bloomers, or a silk robe tied with a ribbon sash, lace at the edges. Small touches of her world: a sprig of dried flowers tucked behind one ear and a leather wrist cuff stamped with a small rune. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: reclining on her back.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body facing the camera; head turned so the tip of her nose points toward the left of the frame; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one arm bends behind her head, the hand cradling the back of her head.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the far distance.\nEXPRESSION: softened eyes, faint sad smile, inner brows raised.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a jade-green hooded short cape with gold trim) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nBODY: her a fern frond and dark red flowers in her hair and woodgrain marks stay exactly as in the attached image — a fern frond and dark red flowers sprouting from her hair, a faint pale woodgrain pattern on the backs of her hands and forearms, and earrings of small linked iron and gold rings.\nHEAD ORNAMENT: her headpiece from the attached image (a red phoenix-feather pin with a small gold chain) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a long chain of heavy linked iron rings wrapped around her forearm) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-22",
+ "record": "records/lutfiel/fantasy-casual7.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 696,
+  "otherWorlds": {
+   "mecha": 0
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "api",
+ "sha256": "db9554985c97b1543576b984c1fd2d66f31dbdbbaca00b2570252cde695114c2",
+ "registered": "2026-12-22"
+}
