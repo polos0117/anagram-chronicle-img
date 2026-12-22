@@ -1,0 +1,77 @@
+{
+ "atelier": "anagram",
+ "card": "martloch",
+ "id": "martloch",
+ "cut": "casual9",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss_25",
+ "ref": "martloch_mecha_kr_game_gloss_25_main.webp",
+ "ref_sha256": "cc0d0a02634b6284798ff88ecb08d50f1243d22f5b29dbd24ce2fda0dc30df96",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "sleeves_up",
+   "layer": "waist_tied",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "ow_martloch_mecha_gate_range",
+  "ofam": "adventure",
+  "item": "desert_nomad",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "hair_tuck",
+  "left": "down",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "midday",
+  "event": "snowball_ambush",
+  "season": "winter",
+  "cityWeather": "snowfall",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "deep",
+  "color": "metallic",
+  "shade": "liquid_silver",
+  "denier": "d40",
+  "expr": "playful",
+  "preset": "stand_high_3q",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "worn": true,
+  "wtouch": [
+   "comm_cuff",
+   "deck_boots"
+  ],
+  "vary": 3
+ },
+ "file": "martloch_mecha_kr_game_gloss_25_casual9.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — a tiger-eared mercenary champion of the frontier, the deadliest blade of her age and loyal to no contract, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a firing range set up before the ruined great gate of Vellister — target drones hanging far off, sandbag lanes and the broken gate towers behind.\nEVENT — the picture is about this instant, caught mid-way: she has just packed a snowball and is half hidden behind a snowbank, arm cocked back, eyes fixed on a target just out of frame.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: light snow falling through the cold air, frost on every edge.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a desert-explorer look — a light linen scarf loose over the shoulders, a cropped linen top, low-slung loose linen trousers — in liquid silver metallic; the outfit colour reads clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 40-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 25-denier compression-knit; shorts, skirts, leather and other heavy materials stay opaque; styled with sleeves pushed up to the elbows and a shirt tied around the waist by its sleeves, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: each piece is remade as off-duty crew wear in the same cut — seamless fitted knit, a soft-shell panel at the shoulder or hip, colour-coded piping and magnetic clasps instead of buttons. Small touches of her world: a slim comm cuff on her wrist and magnetic-soled deck boots. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: asymmetric grin with teeth just showing, one brow raised, eyes narrowed with amusement. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (spiked black-iron shoulder plates painted in a tiger-stripe pattern) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nBODY: her tiger ears and tiger tail stay exactly as in the attached image — a pair of white tiger ears with black stripes on top of her head, each fitted with a slim gold sensor clip, and a long white tiger tail ringed with black stripes, with a black-iron stabiliser ring near its base.\nHEAD ORNAMENT: her headpiece from the attached image (a black-iron hair clamp with a single antenna fin) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a long variable-blade halberd of black steel and red-gold) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (spiked black-iron shoulder plates painted in a tiger-stripe pattern) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset.",
+ "date": "2026-12-22",
+ "record": "records/martloch/mecha-casual9.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 432,
+  "otherWorlds": {
+   "fantasy": 11
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "claude-session",
+ "sha256": "417f0b2311854f3b23d103c4707aabd179e1e952c12ebc199c9d1443445974d2",
+ "registered": "2026-12-22"
+}
