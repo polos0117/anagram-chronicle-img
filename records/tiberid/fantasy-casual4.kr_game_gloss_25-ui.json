@@ -1,0 +1,73 @@
+{
+ "atelier": "anagram",
+ "card": "tiberid",
+ "id": "tiberid",
+ "cut": "casual4",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss_25",
+ "ref": "tiberid_fantasy_kr_game_gloss_25_main.webp",
+ "ref_sha256": "212434432fa84012c7bf0a96a113e553203f329d954a6a83580942e372b4b470",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "earrings"
+  },
+  "era": "now",
+  "place": "ow_tiberid_fantasy_spear_yard",
+  "ofam": "roleplay",
+  "item": "rp_bartender_gown",
+  "posture": "lean_wall",
+  "support": "back_wall",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "high",
+  "right": "hair_tuck",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_left",
+  "turn": "left",
+  "time": "past_midnight",
+  "event": "tb_ribbon_caught",
+  "season": "rainy",
+  "hair": "tucked",
+  "light": "low_warm",
+  "spot": "right_third",
+  "depth": "layered",
+  "view": "foreground",
+  "expr": "amused",
+  "preset": "wall_hair",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear",
+  "wtouch": [
+   "circlet",
+   "belt_pouch"
+  ],
+  "wcol": true,
+  "vary": 3
+ },
+ "file": "tiberid_fantasy_kr_game_gloss_25_casual4.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a fox-eared spear-mage of the cold western passes, the heir who carries on her teacher's unfinished campaign, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: the spear-maker's workshop in Teodanes — ash shafts drying on racks, a grinding wheel, oil cloths and polished spearheads laid out in rows.\nEVENT — the picture is about this instant, caught mid-way: she was winding gold thread round a new spear shaft and has just realised she has wrapped the tip of her own tail in with it — she freezes, tail pinned against the shaft, holding up the spool in disbelief.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a bartender costume cut as a floor-length gown with a high side slit — a satin waistcoat front, a bow tie and rolled sleeves; styled with delicate drop earrings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — jade green, silver and gold, with storm-grey eyes and fox-red hair. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. For this outfit: costumes and uniforms are remade as guild or court dress — embroidered tabards, brocade sashes, leather harness straps and enamel badges, no modern insignia. Small touches of her world: a thin circlet of braided silver wire and an embroidered belt pouch. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a curled silver pauldron shaped like a ram's horn) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nBODY: her red fox ears and fox tail stay exactly as in the attached image — red fox ears on top of her head, each with a small gold ring, and a full, bushy fox tail with a white tip, a ribbon of gold thread tied near its base.\nHEAD ORNAMENT: her headpiece from the attached image (a small gold hairclip shaped like a bird's wing) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (an old leather-bound war manual floating open at her side) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon. The one exception is the object the EVENT line names: it is there as an ordinary tool, practice piece or keepsake, used exactly as the EVENT says.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the spear-maker at the grinding wheel stifles a laugh — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-22",
+ "record": "records/tiberid/fantasy-casual4.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 624,
+  "otherWorlds": {
+   "mecha": 0
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "api",
+ "sha256": "d90ed7734577e47ae0ca4ae36eb3e5a652cee0c6ee699d94ca30ae03230b03b8",
+ "registered": "2026-12-22"
+}

@@ -1,0 +1,73 @@
+{
+ "atelier": "anagram",
+ "card": "tiberid",
+ "id": "tiberid",
+ "cut": "casual6",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss_25",
+ "ref": "tiberid_mecha_kr_game_gloss_25_main.webp",
+ "ref_sha256": "908917b097455ee4e1d3028c23be754b52100222e65365639859763a13bf3172",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "bangles"
+  },
+  "era": "now",
+  "place": "ow_tiberid_mecha_convoy_yard",
+  "ofam": "halloween",
+  "item": "hw2_sheer_ghost_leotard",
+  "posture": "walk",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "eye",
+  "right": "prop",
+  "left": "down",
+  "use": "camera_carry",
+  "kind": "hold",
+  "legs": "walk_pause",
+  "gaze": "camera",
+  "time": "commute_pm",
+  "season": "spring",
+  "cityWeather": "windy",
+  "light": "low_warm",
+  "spot": "left_third",
+  "depth": "flat",
+  "view": "foreground",
+  "denier": "d80",
+  "situ": "wet",
+  "expr": "candid",
+  "preset": "walk_lookback",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "belt",
+  "wtouch": [
+   "id_tag",
+   "mag_clip"
+  ],
+  "wdet": true,
+  "vary": 3
+ },
+ "file": "tiberid_mecha_kr_game_gloss_25_casual6.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — a fox-eared scout lancer of the cold western passes, the heir who carries on her teacher's unfinished campaign, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a convoy marshalling yard at the northern gate of Teodanes — crawler transports lining up, crews loading crates and floodlights coming on at dusk.\nSeason: spring — soft air, new leaves and blossoms.\nWeather: a brisk wind — clouds racing and loose things fluttering.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a sheer ghost costume cut as a stage leotard with sheer tights — layers of translucent white chiffon; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 80-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 60-denier compression-knit; shorts, skirts, leather and other heavy materials stay opaque; styled with a few thin stacked bangles on one wrist; right now — a splash of water has just soaked her clothes — the damp fabric clings to her body line and darkens in patches, a few wet strands of hair stick to her neck and cheek; the fabric stays opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. Small touches of her world: a dog-tag style ID pendant without readable text and a magnetic hair clip in her ship's colour. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: walking.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters away from the camera; looking back over her own right shoulder — the shoulder on the image's right side: her chin comes to rest just above that shoulder, which dips slightly toward the camera, and her upper back turns a little with her head so her shoulder blade and the curve of her spine show, while her hips stay turned away — a natural, unhurried glance back; camera at her eye level; her chest stays turned away — never a full twist that squares her chest to the camera; the look-back comes from her head and a slight turn of her upper back only; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the image's right side toward the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament, the object held close against her side, not pushed toward the camera.\nLEFT HAND: her own left arm hangs relaxed at her side — her far arm, on the image's left side, mostly hidden behind her body — at most its hand shows beside her hip.\nPROP: with her own right hand she carries a palm-sized camera drone by its grip at her side; it is all she holds.\nLEGS: paused mid-walk, weight on the front foot.\nGAZE: she looks into the camera.\nEXPRESSION: an unposed in-between expression, mouth caught mid-shape, brows natural.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a short ivory flight jacket with a swallow crest) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her pale golden fox ears and fox tail stay exactly as in the attached image — pale golden fox ears with white inner fur on top of her head, each fitted with a small silver sensor clip, and a full, bushy pale gold fox tail with a white tip and a jade-green stabiliser ring near its base.\nHEAD ORNAMENT: her headpiece from the attached image (a small bird-wing antenna pin) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a slender beam spear with a silver shaft and a glowing gold blade, a tactical AI module) appears only as one small accessory modelled on its shape and colours — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset.",
+ "date": "2026-12-22",
+ "record": "records/tiberid/mecha-casual6.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 624,
+  "otherWorlds": {
+   "fantasy": 0
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "api",
+ "sha256": "945b13752cb1b102d7efedd9783760395f16855a7be68b58149c9007eb2ce168",
+ "registered": "2026-12-22"
+}
