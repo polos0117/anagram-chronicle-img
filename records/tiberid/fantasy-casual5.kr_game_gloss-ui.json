@@ -1,0 +1,84 @@
+{
+ "atelier": "anagram",
+ "card": "tiberid",
+ "id": "tiberid",
+ "cut": "casual5",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss",
+ "ref": "tiberid_fantasy_kr_game_gloss_main.webp",
+ "ref_sha256": "237b2fba9e6a6bb3ccb683027eb9d7c659f28265c527b3996e171c9f9bcf571f",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ul_underpass",
+  "ofam": "game_cosplay",
+  "item": "gc_faithful",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "full_body",
+  "body": "rear_3q",
+  "head": "turn_side",
+  "camera": "worm",
+  "right": "natural",
+  "left": "down",
+  "use": "",
+  "legs": "stand_relaxed",
+  "gaze": "down",
+  "time": "commute_pm",
+  "season": "winter",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "flat",
+  "view": "foreground",
+  "cosplay": {
+   "source": "game",
+   "game": "goddess_of_victory_nikke",
+   "character": "Dolla",
+   "cut": "faithful",
+   "round": 1
+  },
+  "expr": "serious",
+  "preset": "counter_rear",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "placeParts": {
+   "core": "an underground pedestrian passage at night",
+   "layout": "at the foot of the stairs",
+   "details": [
+    "tiled walls",
+    "a lit vending machine",
+    "a steel handrail"
+   ]
+  }
+ },
+ "file": "tiberid_fantasy_kr_game_gloss_casual5.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a fox-eared spear-mage of the cold western passes, the heir who carries on her teacher's unfinished campaign, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: an underground pedestrian passage at night, at the foot of the stairs — tiled walls, a lit vending machine and a steel handrail.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Dolla from Goddess of Victory: NIKKE — the costume's recognisable colours and parts, cut as the costume as designed — a faithful replica, nothing shortened or opened, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Dolla's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark). Her back is turned toward the camera here, so show it only through what can be seen from behind — a hair ornament, a back emblem, a cape, a carried or slung item — never by twisting her front toward the lens.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters away from the camera; head turned to the side; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; her shoulders, chest and hips turn away from the camera together, no twist at the waist; her chest stays turned away; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — her far arm, on the image's right side, mostly hidden behind her body — at most its hand shows beside her hip.\nLEFT HAND: her own left arm hangs relaxed at her side — her near arm, on the image's left side toward the camera.\nLEGS: weight even on both legs.\nGAZE: her eyes are lowered.\nEXPRESSION: level lowered brow, steady unblinking eyes, mouth closed in a straight line, jaw set.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nBODY: her red fox ears and fox tail stay exactly as in the attached image — red fox ears on top of her head, each with a small gold ring, and a full, bushy fox tail with a white tip, a ribbon of gold thread tied near its base.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-22",
+ "record": "records/tiberid/fantasy-casual5.kr_game_gloss-ui.json",
+ "read": {
+  "usage": 0,
+  "otherWorlds": {
+   "mecha": 0
+  }
+ },
+ "model": "gpt-image",
+ "by": "gpt-session",
+ "generation": {
+  "cosplay": {
+   "source": "game",
+   "game": "goddess_of_victory_nikke",
+   "character": "Dolla",
+   "cut": "faithful"
+  }
+ },
+ "sha256": "899d9b58cd61f670c23a25a5b4011f9b9d5667630dc8c9c95f313065b2cc7142",
+ "registered": "2026-12-22"
+}

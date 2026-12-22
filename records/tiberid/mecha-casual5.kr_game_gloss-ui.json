@@ -1,0 +1,94 @@
+{
+ "atelier": "anagram",
+ "card": "tiberid",
+ "id": "tiberid",
+ "cut": "casual5",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss",
+ "ref": "tiberid_mecha_kr_game_gloss_main.webp",
+ "ref_sha256": "3e0670eb04d13a6173b111ab3ba4d45dd4b578fd2ab840ee209dbf9807b07d81",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "stage_event",
+  "ofam": "game_cosplay",
+  "item": "gc_sporty__running_set",
+  "posture": "sit_lean",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "camera_shoot",
+  "legs": "knees_together",
+  "gaze": "",
+  "turn": "right",
+  "time": "commute_am",
+  "season": "autumn",
+  "light": "low_warm",
+  "spot": "left_third",
+  "depth": "deep",
+  "cosplay": {
+   "source": "game",
+   "game": "genshin_impact",
+   "character": "Xiangling",
+   "cut": "sporty",
+   "round": 1,
+   "outfit": {
+    "key": "gc_sporty__running_set",
+    "design": "cosplay.sporty.running_set",
+    "ko": "스포츠 브라 + 러닝 쇼츠",
+    "en": "a sports bra and tiny split running shorts with an open cropped track jacket",
+    "features": [
+     "act_run",
+     "allure",
+     "cleavage",
+     "collar",
+     "sportswear",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "active",
+     "item": "running_set"
+    }
+   }
+  },
+  "expr": "gentle",
+  "preset": "table_lean_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3
+ },
+ "file": "tiberid_mecha_kr_game_gloss_casual5.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — a fox-eared scout lancer of the cold western passes, the heir who carries on her teacher's unfinished campaign, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a costume event hall on the habitat ring — prop armour pieces, a backdrop wall for photos, white tables and chairs under soft panel light.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a daring adult cosplay of Xiangling from Genshin Impact, reinterpreted as a sports bra and tiny split running shorts with an open cropped track jacket; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Xiangling's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: seated, leaning slightly forward toward the table.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she raises a palm-sized camera drone to her eye to take a photo — her own right hand on the grip, finger on the shutter, her own left hand supports the lens from below.\nLEGS: knees together, feet slightly apart.\nGAZE: one eye is set close to the eyepiece or viewfinder of what she holds, looking through it.\nEXPRESSION: softly lowered brows, warm relaxed eyes, faint closed-lip smile, no tension anywhere.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nBODY: her pale golden fox ears and fox tail stay exactly as in the attached image — pale golden fox ears with white inner fur on top of her head, each fitted with a small silver sensor clip, and a full, bushy pale gold fox tail with a white tip and a jade-green stabiliser ring near its base.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset.",
+ "date": "2026-12-22",
+ "record": "records/tiberid/mecha-casual5.kr_game_gloss-ui.json",
+ "read": {
+  "usage": 0,
+  "otherWorlds": {
+   "fantasy": 11
+  }
+ },
+ "model": "gpt-image",
+ "by": "gpt-session",
+ "generation": {
+  "cosplay": {
+   "source": "game",
+   "game": "genshin_impact",
+   "character": "Xiangling",
+   "cut": "sporty"
+  }
+ },
+ "sha256": "117f885e425c88031a80769707464dd733b2a0ab672aa620eff189965b25c648",
+ "registered": "2026-12-22"
+}
