@@ -1,0 +1,91 @@
+{
+ "atelier": "anagram",
+ "card": "faustoles",
+ "id": "faustoles",
+ "cut": "casual5",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss_25",
+ "ref": "faustoles_fantasy_kr_game_gloss_25_main.webp",
+ "ref_sha256": "0c99f7bb49c1672d67d2fb64a76f2a76b6f1ec87ddc0f9d69acb7ec301180f4d",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "stage_event",
+  "ofam": "game_cosplay",
+  "item": "gc_bunny__bunny",
+  "posture": "sit_lean",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "prop",
+  "left": "prop",
+  "use": "camera_shoot",
+  "kind": "both",
+  "legs": "knees_together",
+  "gaze": "",
+  "turn": "left",
+  "time": "past_midnight",
+  "season": "winter",
+  "light": "top",
+  "spot": "left_third",
+  "depth": "flat",
+  "cosplay": {
+   "source": "anime",
+   "game": "dc_justice_league",
+   "character": "Power Girl",
+   "cut": "bunny",
+   "round": 1,
+   "outfit": {
+    "key": "gc_bunny__bunny",
+    "design": "roleplay.bunny",
+    "ko": "바니 코스튬",
+    "en": "a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband",
+    "features": [
+     "act_ears",
+     "act_stage",
+     "act_tail",
+     "allure"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "roleplay",
+     "item": "bunny"
+    }
+   }
+  },
+  "expr": "serious",
+  "preset": "table_lean_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3
+ },
+ "file": "faustoles_fantasy_kr_game_gloss_25_casual5.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a one-eyed legion commander of the iron empire, an abyss knight who turned what she lost into a fire that will not go out, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a festival costume hall — painted props, a draped backdrop wall for portraits, trestle tables and chairs under hanging lanterns.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Power Girl from DC Comics, reinterpreted as a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Power Girl's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: seated, leaning slightly forward toward the table.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she raises a brass-bound memory glass that keeps a captured image to her eye to take a photo — her own right hand on the grip, finger on the shutter, her own left hand supports the lens from below.\nLEGS: knees together, feet slightly apart.\nGAZE: one eye is set close to the eyepiece or viewfinder of what she holds, looking through it.\nEXPRESSION: level lowered brow, steady unblinking eyes, mouth closed in a straight line, jaw set.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scale-flakes grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-22",
+ "record": "records/faustoles/fantasy-casual5.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 384,
+  "otherWorlds": {}
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "claude-session",
+ "generation": {
+  "cosplay": {
+   "source": "anime",
+   "game": "dc_justice_league",
+   "character": "Power Girl",
+   "cut": "bunny"
+  }
+ },
+ "sha256": "da909c96075c15c1a9296a292a3d538160b9d4b4d629999f3ca350ed4d364af0",
+ "registered": "2026-12-22"
+}
