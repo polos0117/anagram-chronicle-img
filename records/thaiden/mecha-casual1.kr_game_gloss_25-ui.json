@@ -1,0 +1,75 @@
+{
+ "atelier": "anagram",
+ "card": "thaiden",
+ "id": "thaiden",
+ "cut": "casual1",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss_25",
+ "ref": "thaiden_mecha_kr_game_gloss_25_main.webp",
+ "ref_sha256": "577baf2d3298959966cde77d34d8d228c3730ab2deb2cfa875f1cf562471fe47",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "sunglasses_on_head"
+  },
+  "era": "now",
+  "place": "ow_thaiden_mecha_blast_door",
+  "ofam": "evening",
+  "item": "opera_coat",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "cheek",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "commute_pm",
+  "event": "fam_ev_necklace_clasp",
+  "season": "autumn",
+  "cityWeather": "drizzle",
+  "hair": "down",
+  "light": "top",
+  "spot": "left_third",
+  "depth": "flat",
+  "view": "foreground",
+  "lifeMust": true,
+  "expr": "calm",
+  "preset": "chair_3q_high",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "wtouch": [
+   "id_tag",
+   "matte_flick"
+  ],
+  "wcol": true,
+  "vary": 3
+ },
+ "file": "thaiden_mecha_kr_game_gloss_25_casual1.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — a massive twin-halberd gatekeeper from the river plains, who anchors herself in a doorway so that no one passes while she remains, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: the checkpoint at a blast door of the Selithen headquarters — a massive armoured door in rain-streaked concrete, a guard booth with amber lights and workers filing through the scanners.\nEVENT — the picture is about this instant, caught mid-way: she is standing at a mirror reaching behind her neck to fasten the tiny clasp of a fine necklace, chin lowered, eyes on her reflection.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on.\nHair: her hair let down loose over her shoulders — same colour and length as the attached image.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a long gown under an evening coat; styled with sunglasses pushed up on top of her head, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — navy, iron grey and brown with amber beast-frame, green eyes and chestnut hair. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: dresses are station-gala wear — satin-finish technical fabric with geometric panel seams, a metallic shoulder piece and a thin light line along the hem. Small touches of her world: a dog-tag style ID pendant without readable text and a clean matte finish and a thin coloured eyeliner flick. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (an open-frame exoskeleton with thick struts and exposed joints) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scale-flakes grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHEAD ORNAMENT: her headpiece from the attached image (iron rings and a red fibre-optic cord binding her long braid) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a matched pair of heavy iron halberds locked to the frame along both forearms, their hooked blades glowing amber along the edges) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, animal ears or a tail on her.",
+ "date": "2026-12-22",
+ "record": "records/thaiden/mecha-casual1.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 744,
+  "otherWorlds": {
+   "fantasy": 0
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "api",
+ "sha256": "80af75f1dd66d25b06f9efabcaaf4d03eac1293c8d5232b3563972024a001a56",
+ "registered": "2026-12-22"
+}
