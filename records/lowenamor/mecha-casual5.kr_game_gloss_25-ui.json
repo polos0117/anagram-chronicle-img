@@ -1,0 +1,102 @@
+{
+ "atelier": "anagram",
+ "card": "lowenamor",
+ "id": "lowenamor",
+ "cut": "casual5",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss_25",
+ "ref": "lowenamor_mecha_kr_game_gloss_25_main.webp",
+ "ref_sha256": "a44264bf013d7fb71ca2cd208d59dc8baf735d76e9b1ee7422414f2af1e30ddc",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_mecha_briefing_room",
+  "ofam": "game_cosplay",
+  "item": "gc_sheer_robe__lg_feather_robe",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "side",
+  "head": "with_body",
+  "camera": "low",
+  "right": "strap",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_left",
+  "turn": "left",
+  "time": "dawn",
+  "season": "rainy",
+  "light": "two_tone",
+  "depth": "flat",
+  "cosplay": {
+   "source": "game",
+   "game": "starcraft",
+   "character": "Abathur",
+   "cut": "sheer_robe",
+   "round": 1,
+   "outfit": {
+    "key": "gc_sheer_robe__lg_feather_robe",
+    "design": "cosplay.sheer_robe.lg_feather_robe",
+    "ko": "깃털 트림 숏 로브 + 새틴 세트",
+    "en": "an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs",
+    "features": [
+     "act_robe",
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "lingerie",
+     "item": "lg_feather_robe"
+    }
+   }
+  },
+  "expr": "half_smile",
+  "preset": "strap_tilt",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "a pilots' briefing room of tiered seats",
+   "layout": "down at the front",
+   "details": [
+    "a tactical display with no readable text",
+    "helmets on seats",
+    "a dimmed light strip"
+   ]
+  }
+ },
+ "file": "lowenamor_mecha_kr_game_gloss_25_casual5.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — a cat-eared hologram dancer of the old capital's noble halls, a beautiful infiltrator who turns two great warlords against each other, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a pilots' briefing room of tiered seats, down at the front — a tactical display with no readable text, helmets on seats and a dimmed light strip.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a daring adult cosplay of Abathur from StarCraft, reinterpreted as an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Abathur's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera slightly below, looking up at her; a wall or backdrop of the place close behind her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nMOMENT: one thumb hooks under a shoulder strap.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the left of the frame.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nBODY: her lilac-grey cat ears and cat tail stay exactly as in the attached image — lilac-grey cat ears on top of her head, each fitted with a tiny gold signal clip, and a long, slender lilac-grey cat tail with a small gold stabiliser ring near the tip.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset.",
+ "date": "2026-12-22",
+ "record": "records/lowenamor/mecha-casual5.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 456,
+  "otherWorlds": {
+   "fantasy": 11
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "claude-session",
+ "generation": {
+  "cosplay": {
+   "source": "game",
+   "game": "starcraft",
+   "character": "Abathur",
+   "cut": "sheer_robe"
+  }
+ },
+ "sha256": "d4041081f9a9018e187d85423ef117e1bcdcc1eaca1a05f9bee96de3db2ca85f",
+ "registered": "2026-12-22"
+}
