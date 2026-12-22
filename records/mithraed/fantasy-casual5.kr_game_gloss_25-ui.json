@@ -1,0 +1,100 @@
+{
+ "atelier": "anagram",
+ "card": "mithraed",
+ "id": "mithraed",
+ "cut": "casual5",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss_25",
+ "ref": "mithraed_fantasy_kr_game_gloss_25_main.webp",
+ "ref_sha256": "8090f2a98e4c576680b8550514f05ff186746737afcb1f1dfbba31da63255474",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_fantasy_glow_orchard",
+  "ofam": "game_cosplay",
+  "item": "gc_cutout_dress__pt_cutout_mini",
+  "posture": "sit_floor",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "tilt",
+  "camera": "top",
+  "right": "floor_brace",
+  "left": "lap",
+  "use": "",
+  "legs": "knee_up",
+  "gaze": "screen_left",
+  "turn": "left",
+  "time": "night_out",
+  "season": "winter",
+  "cityWeather": "snowfall",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "deep",
+  "view": "foreground",
+  "cosplay": {
+   "source": "anime",
+   "game": "solo_leveling",
+   "character": "Baek Yoonho",
+   "cut": "cutout_dress",
+   "round": 1,
+   "outfit": {
+    "key": "gc_cutout_dress__pt_cutout_mini",
+    "design": "party.pt_cutout_mini",
+    "ko": "사이드 컷아웃 미니",
+    "en": "a fitted mini dress with small side cutouts and pointed heels",
+    "features": [
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "party",
+     "item": "pt_cutout_mini"
+    }
+   }
+  },
+  "expr": "candid",
+  "preset": "floor_low_cam",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "an enchanted orchard of apple trees, fruit glowing faintly gold",
+   "layout": "in a grassy row between trees",
+   "details": [
+    "a wicker basket in the grass",
+    "rabbits under the boughs",
+    "a stone wall"
+   ]
+  }
+ },
+ "file": "mithraed_fantasy_kr_game_gloss_25_casual5.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a veteran sylvan archer of the briar woods, an old master of the longbow whose arrows land only where she wills, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: an enchanted orchard of apple trees, fruit glowing faintly gold, in a grassy row between trees — a wicker basket in the grass, rabbits under the boughs and a stone wall.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: light snow falling through the cold air, frost on every edge.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Baek Yoonho from Solo Leveling, reinterpreted as a fitted mini dress with small side cutouts and pointed heels; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Baek Yoonho's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: sitting on the ground.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; head tilted slightly; camera directly above her, looking straight down; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the left of the frame.\nEXPRESSION: an unposed in-between expression, mouth caught mid-shape, brows natural.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nBODY: her leaves and white blossoms in her hair and woodgrain marks stay exactly as in the attached image — small leaves and white flowers sprouting from her hair, a faint pale woodgrain pattern across her shoulders and upper arms, and earrings of clear amber with a tiny leaf caught inside.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-22",
+ "record": "records/mithraed/fantasy-casual5.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 312,
+  "otherWorlds": {}
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "claude-session",
+ "generation": {
+  "cosplay": {
+   "source": "anime",
+   "game": "solo_leveling",
+   "character": "Baek Yoonho",
+   "cut": "cutout_dress"
+  }
+ },
+ "sha256": "fa5394c00ffab314c1ac09c99a59de368d1f85e5e0833e1f6298bb373f6104ac",
+ "registered": "2026-12-22"
+}
