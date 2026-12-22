@@ -1,0 +1,92 @@
+{
+ "atelier": "anagram",
+ "card": "martloch",
+ "id": "martloch",
+ "cut": "casual5",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss",
+ "ref": "martloch_fantasy_kr_game_gloss_main.webp",
+ "ref_sha256": "b129c37a9a93523eb8f527291d2fdf2cfad54c8001106d62e511d10bfa2031cc",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "esports_arena",
+  "ofam": "game_cosplay",
+  "item": "gc_sheer_robe__lg_kimono_robe",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "back",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "stand_relaxed",
+  "gaze": "horizon",
+  "time": "past_midnight",
+  "season": "winter",
+  "light": "low_warm",
+  "spot": "left_third",
+  "depth": "flat",
+  "cosplay": {
+   "source": "anime",
+   "game": "marvel_endgame",
+   "character": "Nick Fury",
+   "cut": "sheer_robe",
+   "round": 1,
+   "outfit": {
+    "key": "gc_sheer_robe__lg_kimono_robe",
+    "design": "cosplay.sheer_robe.lg_kimono_robe",
+    "ko": "와이드 소매 숏 로브 + 홀터 세트",
+    "en": "an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs",
+    "features": [
+     "act_robe",
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "lingerie",
+     "item": "lg_kimono_robe"
+    }
+   }
+  },
+  "expr": "",
+  "preset": "rail_rear",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3
+ },
+ "file": "martloch_fantasy_kr_game_gloss_casual5.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a tiger-eared god-slaying warlord of the northern highlands, the mightiest blade of her age and loyal to no one, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a grand tournament amphitheatre at night — a stage of carved game booths beneath a huge glowing scrying mirror, coloured spirit lights sweeping over tiered seats.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a daring adult cosplay of Nick Fury from Marvel Comics, reinterpreted as an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Nick Fury's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark). Her back is turned toward the camera here, so show it only through what can be seen from behind — a hair ornament, a back emblem, a cape, a carried or slung item — never by twisting her front toward the lens.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; back to the camera; camera at her eye level; seen from behind — her head, shoulders, back and hips all face away from the camera in one line, no twist at the waist; her face and chest are not shown, and any skin the outfit reveals shows only from behind (shoulders, open back, the backs of her legs); she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — on the image's right side, since her back is to the camera.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — on the image's left side, since her back is to the camera.\nLEGS: weight even on both legs.\nGAZE: she looks toward the far distance.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nBODY: her tiger ears and tiger tail stay exactly as in the attached image — tiger ears on top of her head with gold rings, and a long striped tiger tail with a gold band.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-22",
+ "record": "records/martloch/fantasy-casual5.kr_game_gloss-ui.json",
+ "read": {
+  "usage": 467,
+  "otherWorlds": {
+   "mecha": 0
+  }
+ },
+ "model": "gpt-image",
+ "by": "gpt-session",
+ "generation": {
+  "cosplay": {
+   "source": "anime",
+   "game": "marvel_endgame",
+   "character": "Nick Fury",
+   "cut": "sheer_robe"
+  }
+ },
+ "sha256": "ec0fa7e4f823ca4dce13dc45b43a7008f37575792da1243bb28cacd45392c713",
+ "registered": "2026-12-22"
+}
