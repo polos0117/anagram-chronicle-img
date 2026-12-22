@@ -1,0 +1,75 @@
+{
+ "atelier": "anagram",
+ "card": "dachryn",
+ "id": "dachryn",
+ "cut": "casual8",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss",
+ "ref": "dachryn_fantasy_kr_game_gloss_main.webp",
+ "ref_sha256": "580a2b19529c26ff9cc8953cac4c63ba1f1d2c7ea2812b17f12f81c93b2eaa7f",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "sleeves_up",
+   "acc": "square_glasses"
+  },
+  "era": "now",
+  "place": "stage_open_air",
+  "ofam": "dongtan",
+  "item": "dongtan_knit_mini",
+  "posture": "jump_up",
+  "support": "none",
+  "frame": "environmental",
+  "body": "front",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "wave",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "turn": "front",
+  "time": "dawn",
+  "moment": "heels_kicked",
+  "season": "winter",
+  "cityWeather": "clear_cold",
+  "light": "back",
+  "spot": "low_small",
+  "depth": "deep",
+  "view": "foreground",
+  "expr": "nostalgic",
+  "preset": "jump_up_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "wrist",
+  "wtouch": [
+   "bone_pin",
+   "moonstone"
+  ],
+  "wcol": true,
+  "wdet": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "dachryn_fantasy_kr_game_gloss_casual8.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a dark paladin empress of the iron empire, small in stature and vast in command, whose voice bends the knees of the defiant, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: an open-air amphitheatre of carved stone tiers facing a pillared stage, banners stirring.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: a clear, icy-blue sky and sharp cold light.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nSmall moment: a pair of high heels lies kicked off on the floor near her feet.\nOutfit: a body-hugging ribbed knit mini dress that traces every curve of bust, waist and hips, with high heels; styled with sleeves pushed up to the elbows and black square-framed glasses, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — navy, black and silver, with garnet-red eyes and black hair. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. For this outfit: each piece is remade as its storybook counterpart in the same cut — a top becomes a laced linen chemise-top with an embroidered edge, trousers become fitted suede breeches, a jacket becomes a short wool jerkin, with a tooled leather belt and a small pouch. Small touches of her world: a carved wooden hairpin and a pendant of polished moonstone on a leather cord. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: caught at the top of a joyful jump, both feet off the ground and her knees tucked up behind her, hair lifting.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; she is small in the lower part of the frame, the place rising above her; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: one hand is raised beside her face, waving.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: her eyes are lowered.\nEXPRESSION: soft distant eyes, faint wistful half-smile, brows gently raised at the inner ends.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (stepped pauldrons built up in tiers like stairs with silver edging) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer body is fully human — no animal ears, tail, horns, wings or scale-flakes grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHEAD ORNAMENT: her headpiece from the attached image (a tall silver crown wrought as small birds perched along branches) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a long straight sword laid across her knees, violet shadow runes glowing along the blade) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-22",
+ "record": "records/dachryn/fantasy-casual8.kr_game_gloss-ui.json",
+ "read": {
+  "usage": 120,
+  "otherWorlds": {
+   "mecha": 11
+  }
+ },
+ "model": "gpt-image",
+ "by": "gpt-session",
+ "sha256": "fb9ea063b493c4850da1cd977327925c93fc3607a47eff58ac9d9db354e72a0e",
+ "registered": "2026-12-22"
+}
