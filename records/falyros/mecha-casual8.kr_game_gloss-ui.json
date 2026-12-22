@@ -1,0 +1,69 @@
+{
+ "atelier": "anagram",
+ "card": "falyros",
+ "id": "falyros",
+ "cut": "casual8",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss",
+ "ref": "falyros_mecha_kr_game_gloss_main.webp",
+ "ref_sha256": "6b234216ef0562849df8507caa77d864cc762fda8801ba4d3dbc09537f9e6678",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "golf_course",
+  "ofam": "outdoor",
+  "item": "od_flannel_vest",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "side",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "hair_tuck",
+  "left": "hip",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_right",
+  "turn": "right",
+  "time": "commute_am",
+  "moment": "bubbles_float",
+  "season": "summer",
+  "cityWeather": "muggy",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "deep",
+  "expr": "gentle",
+  "preset": "hair_hip_waist",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "belt",
+  "wtouch": [
+   "metal_cuff_tail",
+   "headset"
+  ],
+  "wcol": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "falyros_mecha_kr_game_gloss_casual8.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — a leopard-eared storm assault pilot of the northern woods, whose single sonic roar can halt an army on a narrow bridge, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a golf green in a colony dome on a bright morning — a flag in the hole, smooth rolling grass, a white sand bunker and the dome's lattice overhead.\nSeason: high summer — hot air and strong sunlight.\nWeather: muggy heat — thick, damp air and a haze over the distance.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; fresh low sunlight, long cool shadows.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nSmall moment: soap bubbles drift through the air in front of her.\nOutfit: a soft flannel shirt under a quilted down vest with straight jeans, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — black, jade green and gold, with white sound-ripple and leopard-spot accents, crimson eyes and violet hair. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: outerwear becomes a padded flight jacket or a soft-shell deck coat with its magnetic collar folded open, patch-free sleeve panels and grip-soled deck boots. Small touches of her world: her hair in a sleek high ponytail held by a metal cuff and a thin headset band resting around her neck. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one hand tucks hair behind her ear.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the right of the frame.\nEXPRESSION: softly lowered brows, warm relaxed eyes, faint closed-lip smile, no tension anywhere.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a cropped black bomber jacket with a leopard-spotted lining) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nBODY: her snow-leopard ears and a ringed snow-leopard tail stay exactly as in the attached image — round snow-leopard ears covered in pale silver-grey fur with charcoal rosettes on top of her head, each with a black sensor clip, and a long, thick snow-leopard tail ringed with charcoal rosettes and a jade-green stabiliser ring near its base.\nHEAD ORNAMENT: her headpiece from the attached image (a pair of small antenna pins clipped above one ear) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a heavy spear with a curved double blade at its head, a ring-shaped sonic amplifier pulsing between the blades, and a gold-banded black haft) appears only as one small accessory modelled on its shape and colours — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset.",
+ "date": "2026-12-22",
+ "record": "records/falyros/mecha-casual8.kr_game_gloss-ui.json",
+ "read": {
+  "usage": 0,
+  "otherWorlds": {
+   "fantasy": 0
+  }
+ },
+ "model": "image_gen",
+ "by": "gpt-session",
+ "sha256": "fe90374c555215c06963ba66f50ba63eb75b32fef23b22350adc501306e76c1d",
+ "registered": "2026-12-22"
+}
