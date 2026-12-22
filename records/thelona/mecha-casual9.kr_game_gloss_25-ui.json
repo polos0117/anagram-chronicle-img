@@ -1,0 +1,69 @@
+{
+ "atelier": "anagram",
+ "card": "thelona",
+ "id": "thelona",
+ "cut": "casual9",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss_25",
+ "ref": "thelona_mecha_kr_game_gloss_25_main.webp",
+ "ref_sha256": "8af462db154d9a7c1f5f5cdc0874411e7cb1f43041d82d14743685e7e014b643",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "yacht_helm",
+  "ofam": "resort",
+  "item": "rs_short_kaftan",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "environmental",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "rail",
+  "left": "hair_tuck",
+  "use": "",
+  "legs": "",
+  "gaze": "up",
+  "turn": "front",
+  "time": "commute_am",
+  "event": "wear_cover_knot",
+  "season": "autumn",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "deep",
+  "color": "block",
+  "shade": "block_red",
+  "expr": "focused",
+  "preset": "rail_sky_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "ear",
+  "wtouch": [
+   "metal_cuff_tail",
+   "id_tag"
+  ],
+  "vary": 3
+ },
+ "file": "thelona_mecha_kr_game_gloss_25_casual9.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — a strategist pilot of the high passes, a terrain analyst who keeps an exact ledger of every kindness and every slight, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: the helm of a white composite sailing yacht heeling gently on the blue sea of a terraformed world, a wheel ringed with soft indicator lights in front and taut sails above.\nEVENT — the picture is about this instant, caught mid-way: she is retying the knot of her wrap at her hip, glancing down, the loose ends held between her fingers.\nSeason: autumn — cool, clear air and turning leaves.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; fresh low sunlight, long cool shadows.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a short embroidered kaftan with a tasselled neckline — colour-blocked in red, navy and white, bold separate panels of each; every colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: swimwear is a colony-pool suit of smooth compression fabric with panel seams, colour-coded piping and a small magnetic clasp at the hip or neck. Small touches of her world: her hair in a sleek high ponytail held by a metal cuff and a dog-tag style ID pendant without readable text. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a long black flight coat lined in gold with a line-above-a-mountain emblem) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scale-flakes grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim gold headset with a curved mic) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a slim battlefield map terminal) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, animal ears or a tail on her.",
+ "date": "2026-12-22",
+ "record": "records/thelona/mecha-casual9.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 768,
+  "otherWorlds": {
+   "fantasy": 0
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "api",
+ "sha256": "cbac3aafd37849106e664ccee87a5fa77f1d3f27f229acd07af85fa9492ce4ba",
+ "registered": "2026-12-22"
+}
