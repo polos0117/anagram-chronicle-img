@@ -1,0 +1,74 @@
+{
+ "atelier": "anagram",
+ "card": "gwin",
+ "id": "gwin",
+ "cut": "casual1",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss",
+ "ref": "gwin_fantasy_kr_game_gloss_main.webp",
+ "ref_sha256": "e58e64dad470aa6dcd9df5b57d1af174f81126d4a0ab24f01056bb6c9c1b8fda",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "round_glasses"
+  },
+  "era": "now",
+  "place": "ow_gwin_fantasy_training_yard",
+  "ofam": "workwear",
+  "item": "apron_knit_dress",
+  "posture": "stand",
+  "support": "none",
+  "frame": "face_close",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "v_sign",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "midday",
+  "event": "snow_fair",
+  "season": "winter",
+  "cityWeather": "snowfall",
+  "light": "back",
+  "depth": "flat",
+  "denier": "d60",
+  "lifeMust": true,
+  "expr": "calm",
+  "preset": "vsign_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "wrist",
+  "worn": true,
+  "wtouch": [
+   "dried_flower",
+   "belt_pouch"
+  ],
+  "wcol": true,
+  "vary": 3
+ },
+ "file": "gwin_fantasy_kr_game_gloss_casual1.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a tall paladin captain of the wind, a guardian of the mountain gates who keeps every oath she swears, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: the training yard of the oath knights in Teodanes — packed sand, straw targets, racks of practice glaives and a great war drum on a stand by the wall.\nEVENT — the picture is about this instant, caught mid-way: at the first-snow fair she is holding a steaming cup in both hands close to her face, snowflakes catching in her hair, a lantern-lit stall glowing behind her.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: light snow falling through the cold air, frost on every edge.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a canvas workshop apron over a fitted ribbed mini dress, sleeves pushed up; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 60-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 40-denier fine silk; shorts, skirts, leather and other heavy materials stay opaque; styled with thin round wire-rimmed glasses, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — jade green, bright silver and gold, with deep amber eyes and black hair. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. For this outfit: outerwear becomes a hooded wool mantle, a quilted jerkin or a hand-knitted cable jumper with horn toggles, over soft laced leather boots. Small touches of her world: a sprig of dried flowers tucked behind one ear and an embroidered belt pouch. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a close-up of her face and hair; camera slightly below, looking up at her; a wall or backdrop of the place close behind her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a large right pauldron of overlapping silver wings) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scale-flakes grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHEAD ORNAMENT: her headpiece from the attached image (a silver wing-shaped hair ornament tied with a jade-green cord) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a great crescent-bladed glaive taller than she is) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a large right pauldron of overlapping silver wings) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-22",
+ "record": "records/gwin/fantasy-casual1.kr_game_gloss-ui.json",
+ "read": {
+  "usage": 48,
+  "otherWorlds": {
+   "mecha": 11
+  }
+ },
+ "model": "gpt-image-2.6-sunburst",
+ "by": "api",
+ "sha256": "887f765295b3b51e104384064059fa68ac6641a7a3308e912d58f46937c77a55",
+ "registered": "2026-12-22"
+}

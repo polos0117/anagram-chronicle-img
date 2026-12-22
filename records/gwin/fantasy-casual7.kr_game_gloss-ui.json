@@ -1,0 +1,86 @@
+{
+ "atelier": "anagram",
+ "card": "gwin",
+ "id": "gwin",
+ "cut": "casual7",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss",
+ "ref": "gwin_fantasy_kr_game_gloss_main.webp",
+ "ref_sha256": "e58e64dad470aa6dcd9df5b57d1af174f81126d4a0ab24f01056bb6c9c1b8fda",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "collar_open",
+   "fit": "midi",
+   "acc": "square_glasses",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "wd_fantasy_armoury",
+  "ofam": "office",
+  "item": "of_shirt_dress",
+  "posture": "half_kneel",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "top",
+  "right": "prop",
+  "left": "prop",
+  "use": "tool_fix",
+  "legs": "",
+  "gaze": "",
+  "turn": "left",
+  "time": "night_out",
+  "moment": "pencil_ear",
+  "season": "summer",
+  "hair": "messy_bun",
+  "light": "top",
+  "spot": "left_third",
+  "depth": "layered",
+  "color": "dusty",
+  "shade": "mushroom",
+  "situ": "sleeves_up",
+  "expr": "wistful",
+  "preset": "half_kneel_both",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "bag",
+  "wtouch": [
+   "ankle_boots",
+   "moonstone"
+  ],
+  "wdet": true,
+  "vary": 3,
+  "placeParts": {
+   "core": "an armoury alcove in a mage-tower",
+   "layout": "in a round tower room",
+   "details": [
+    "racks of staves and blades",
+    "light through a lancet window",
+    "a worktable of scabbards"
+   ]
+  }
+ },
+ "file": "gwin_fantasy_kr_game_gloss_casual7.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a tall paladin captain of the wind, a guardian of the mountain gates who keeps every oath she swears, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: an armoury alcove in a mage-tower, in a round tower room — racks of staves and blades, light through a lancet window and a worktable of scabbards.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; lamps lit inside, the window dark with night.\nHair: her hair twisted up into a high, loose bun with soft strands falling around her face — same colour and length as the attached image.\nLight direction: a pool of light from above, the surroundings dimmer.\nSmall moment: a pencil is tucked behind her ear.\nOutfit: a belted poplin shirt dress with rolled sleeves — in mushroom greige; the outfit colour reads clearly at first glance; styled with the collar turned up and left open, a mid-calf length and black square-framed glasses; right now — mid-task she has pushed her sleeves up above the elbows and opened one more button at the collar, baring her forearms and collarbones, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. For this outfit: each piece is remade as its storybook counterpart in the same cut — a top becomes a laced linen chemise-top with an embroidered edge, trousers become fitted suede breeches, a jacket becomes a short wool jerkin, with a tooled leather belt and a small pouch. Small touches of her world: soft lace-up leather ankle boots and a pendant of polished moonstone on a leather cord. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: kneeling on one knee, the other foot planted flat in front of her.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera directly above her, looking straight down; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she adjusts a small mechanism on the work surface with a small screwdriver — her own right hand turns the screwdriver, her own left hand holds the piece steady.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: softened eyes, faint sad smile, inner brows raised.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a large right pauldron of overlapping silver wings) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer body is fully human — no animal ears, tail, horns, wings or scale-flakes grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHEAD ORNAMENT: her headpiece from the attached image (a silver wing-shaped hair ornament tied with a jade-green cord) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a great crescent-bladed glaive taller than she is) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-22",
+ "record": "records/gwin/fantasy-casual7.kr_game_gloss-ui.json",
+ "read": {
+  "usage": 48,
+  "otherWorlds": {
+   "mecha": 11
+  }
+ },
+ "model": "gpt-image-2.6-sunburst",
+ "by": "api",
+ "sha256": "c74194c5ea85d96f0aae1b26cfc53977b9e3d52d5f0ec20475d7de239a1988ed",
+ "registered": "2026-12-22"
+}
