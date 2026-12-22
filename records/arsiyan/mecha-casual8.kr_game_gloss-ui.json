@@ -1,0 +1,74 @@
+{
+ "atelier": "anagram",
+ "card": "arsiyan",
+ "id": "arsiyan",
+ "cut": "casual8",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss",
+ "ref": "arsiyan_mecha_kr_game_gloss_main.webp",
+ "ref_sha256": "f12874cf7e9349bad398a082eb72fb2d20dc80a582220e722b8527ad5d4f479c",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain",
+   "placement": "piping"
+  },
+  "era": "now",
+  "place": "amuse_coaster",
+  "ofam": "party",
+  "item": "pt_snake_leather_mini",
+  "posture": "walk",
+  "support": "none",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "down",
+  "use": "sung_dangle",
+  "legs": "walk_stride",
+  "gaze": "horizon",
+  "time": "commute_pm",
+  "moment": "heels_kicked",
+  "season": "spring",
+  "cityWeather": "windy",
+  "hair": "hat",
+  "light": "dappled",
+  "spot": "low_small",
+  "depth": "deep",
+  "view": "foreground",
+  "denier": "d60",
+  "expr": "",
+  "preset": "walk_away",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "belt",
+  "hide": true,
+  "wtouch": [
+   "planet_pin",
+   "deck_boots"
+  ],
+  "vary": 3
+ },
+ "file": "arsiyan_mecha_kr_game_gloss_casual8.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — a horse-eared lancer pilot of the northern plains, a rapid-response escort who answers whenever she is called, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a funfair plaza inside a colony dome, the looping track of a magnetic coaster rising toward the artificial sky behind and a white composite railing at the exit gate.\nSeason: spring — soft air, new leaves and blossoms.\nWeather: a brisk wind — clouds racing and loose things fluttering.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nHair: a casual hat, cap or hood that suits the outfit, her hair showing beneath it — same colour and length as the attached image.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: a pair of high heels lies kicked off on the floor near her feet.\nOutfit: a black snakeskin-embossed leather mini skirt with a one-shoulder bodysuit and strappy heels; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 60-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 40-denier compression-knit; shorts, skirts, leather and other heavy materials stay opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: dresses are station-gala wear — satin-finish technical fabric with geometric panel seams, a metallic shoulder piece and a thin light line along the hem. Small touches of her world: a small colony pin shaped like a ringed planet, no letters and magnetic-soled deck boots. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: walking.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; back to the camera; camera at her eye level; seen from behind — her head, shoulders, back and hips all face away from the camera in one line, no twist at the waist; her face and chest are not shown, and any skin the outfit reveals shows only from behind (shoulders, open back, the backs of her legs); she is small in the lower part of the frame, the place rising above her; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — on the image's right side, since her back is to the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament, the object held close against her side, not pushed toward the camera.\nLEFT HAND: her own left arm hangs relaxed at her side — on the image's left side, since her back is to the camera.\nPROP: with her own right hand she dangles a pair of slim mirrored smart shades from her fingertips by one temple; it is all she holds.\nLEGS: mid-stride, one heel lifting.\nGAZE: she looks toward the far distance.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (layered shoulder armour with water-jet nozzles and a raindrop emblem) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a hooded rain jacket hides her horse ears and a long field coat covers her tail. Her blue-grey roan horse ears and a flowing horse tail stay tucked away out of sight except one small giveaway: a blue status light blinking on an ear clip at the edge of the hood. The people around her notice nothing.\nHEAD ORNAMENT: her headpiece from the attached image (a slim silver headset with a small antenna fin) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a long assault lance of silver steel with an aqua-glowing tip that sprays a thin jet of high-pressure coolant) appears only as one small accessory modelled on its shape and colours — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset.",
+ "date": "2026-12-22",
+ "record": "records/arsiyan/mecha-casual8.kr_game_gloss-ui.json",
+ "read": {
+  "usage": 167,
+  "otherWorlds": {
+   "fantasy": 11
+  }
+ },
+ "model": "image_gen",
+ "by": "gpt-session",
+ "sha256": "39d99ded22d6fd6e0f2b7c48e1e1b5b9a78ee3993c472e11fde16fed19622c7b",
+ "registered": "2026-12-22"
+}

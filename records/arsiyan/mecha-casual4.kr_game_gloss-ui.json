@@ -1,0 +1,71 @@
+{
+ "atelier": "anagram",
+ "card": "arsiyan",
+ "id": "arsiyan",
+ "cut": "casual4",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss",
+ "ref": "arsiyan_mecha_kr_game_gloss_main.webp",
+ "ref_sha256": "f12874cf7e9349bad398a082eb72fb2d20dc80a582220e722b8527ad5d4f479c",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain",
+   "placement": "contrast_trim"
+  },
+  "era": "now",
+  "place": "ow_arsiyan_mecha_escort_hangar",
+  "ofam": "roleplay",
+  "item": "rp_lab_roleplay_gown",
+  "posture": "reach_up",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "over_shoulder",
+  "camera": "high",
+  "right": "reach_high",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "time": "commute_am",
+  "event": "ar_mist_horse",
+  "season": "winter",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "flat",
+  "view": "foreground",
+  "expr": "soft_smile",
+  "preset": "shelf_high_look",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "bag",
+  "wtouch": [
+   "id_tag",
+   "mag_clip"
+  ],
+  "vary": 3
+ },
+ "file": "arsiyan_mecha_kr_game_gloss_casual4.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — a horse-eared lancer pilot of the northern plains, a rapid-response escort who answers whenever she is called, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: the escort-frame hangar of the covenant forces — a streamlined silver-and-jade suit on its stand, coolant tanks, hose reels and a drain grate in the wet floor.\nEVENT — the picture is about this instant, caught mid-way: she has breathed on the cold hangar window and drawn a small running horse in the mist with one fingertip, and has leaned back to look at it with the dawn coming pink through its outline.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a laboratory-themed costume cut as a floor-length gown with a high side slit — crisp white lab-coat lapels and a clipped badge without text, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: costumes and uniforms are remade as fleet or colony uniforms — shoulder piping, rank-free chevron shapes, a collar tab and a magnetic belt, no real insignia. Small touches of her world: a dog-tag style ID pendant without readable text and a magnetic hair clip in her ship's colour. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (layered shoulder armour with water-jet nozzles and a raindrop emblem) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nBODY: her blue-grey roan horse ears and a flowing horse tail stay exactly as in the attached image — a pair of horse ears with a dappled blue-grey roan coat on top of her head, each fitted with a silver sensor clip and a tiny blue status light, and a long, flowing blue-grey horse tail bound near its base with a silver stabiliser ring.\nHEAD ORNAMENT: her headpiece from the attached image (a slim silver headset with a small antenna fin) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a long assault lance of silver steel with an aqua-glowing tip that sprays a thin jet of high-pressure coolant) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — a mechanic behind her pretends not to have seen — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset.",
+ "date": "2026-12-22",
+ "record": "records/arsiyan/mecha-casual4.kr_game_gloss-ui.json",
+ "read": {
+  "usage": 167,
+  "otherWorlds": {
+   "fantasy": 11
+  }
+ },
+ "model": "image_gen",
+ "by": "gpt-session",
+ "sha256": "a345691e2782058f001a2b518c6030a5d1152b755809d2f50377d2a311fb4ac1",
+ "registered": "2026-12-22"
+}

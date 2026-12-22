@@ -1,0 +1,84 @@
+{
+ "atelier": "anagram",
+ "card": "arsiyan",
+ "id": "arsiyan",
+ "cut": "casual8",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss",
+ "ref": "arsiyan_fantasy_kr_game_gloss_main.webp",
+ "ref_sha256": "ad8eb90c481b0cb3985d9b3b289c88c9318484e574ea64363409bd587de6a868",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "hair_ribbon",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "wd_fantasy_herb_garden",
+  "ofam": "costume",
+  "item": "cs_belly_dance_jumpsuit",
+  "posture": "half_kneel",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "turn_side",
+  "camera": "floor",
+  "right": "low_shelf",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "turn": "right",
+  "time": "commute_pm",
+  "moment": "paint_streak",
+  "season": "spring",
+  "cityWeather": "drizzle",
+  "light": "two_tone",
+  "spot": "right_third",
+  "depth": "layered",
+  "color": "pastel",
+  "shade": "powder_pink",
+  "denier": "d80",
+  "expr": "pensive",
+  "preset": "shelf_low_kneel",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "worn": true,
+  "wtouch": [
+   "dried_flower",
+   "circlet"
+  ],
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "a walled herb garden of a wizards' academy",
+   "layout": "in a sunken square",
+   "details": [
+    "glass bell jars",
+    "a potting table"
+   ]
+  }
+ },
+ "file": "arsiyan_fantasy_kr_game_gloss_casual8.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a dragoon knight of the northern plains, a lancer who answers when she is called, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a walled herb garden of a wizards' academy, in a sunken square — glass bell jars and a potting table.\nSeason: spring — soft air, new leaves and blossoms.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nSmall moment: a streak of paint marks the back of her hand.\nOutfit: a belly dance costume cut as a fitted jumpsuit — coin trim and floating chiffon — in soft pastel powder pink; the outfit colour reads clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 80-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 60-denier fine silk; shorts, skirts, leather and other heavy materials stay opaque; styled with a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. Small touches of her world: a sprig of dried flowers tucked behind one ear and a thin circlet of braided silver wire. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: kneeling on one knee, the other foot planted flat in front of her.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body facing the camera; head turned so the tip of her nose points toward the right of the frame; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one hand reaches into a low shelf beside her near the floor, drawing out a book or a small box.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: her eyes are lowered.\nEXPRESSION: slightly furrowed brow, softened eyes, lips lightly pressed together.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a pair of silver pauldrons shaped like dragon wings) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nBODY: her white horse ears and a flowing white horse tail stay exactly as in the attached image — a pair of white horse ears on top of her head with silver ear cuffs and small sapphire drops, and a long flowing white horse tail bound with a silver ring and a blue ribbon.\nHEAD ORNAMENT: her headpiece from the attached image (a thin silver circlet set with a sapphire across her forehead) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a long silver spear with a slender leaf-shaped head and a blue tassel beneath it) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a pair of silver pauldrons shaped like dragon wings) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-22",
+ "record": "records/arsiyan/fantasy-casual8.kr_game_gloss-ui.json",
+ "read": {
+  "usage": 156,
+  "otherWorlds": {
+   "mecha": 0
+  }
+ },
+ "model": "image_gen",
+ "by": "gpt-session",
+ "sha256": "fa7c0172ba2794749611c5e4a96df1c8aa02c357de3219fc55df23e30e561bf0",
+ "registered": "2026-12-22"
+}
