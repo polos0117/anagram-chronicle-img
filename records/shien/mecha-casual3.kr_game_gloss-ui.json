@@ -1,0 +1,73 @@
+{
+ "atelier": "anagram",
+ "card": "shien",
+ "id": "shien",
+ "cut": "casual3",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss",
+ "ref": "shien_mecha_kr_game_gloss_main.webp",
+ "ref_sha256": "9eb5cc523404ed56dc2bc4b8812a88b1c3047eb2dd749f2c0c65ad8d9ad80920",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "textured_swim",
+   "acc": "hair_ribbon"
+  },
+  "era": "now",
+  "place": "spa_onsen",
+  "ofam": "swimwear",
+  "item": "sw_drape_wrap_long",
+  "posture": "stand_arch",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "floor",
+  "right": "strap_slip",
+  "left": "hip",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "midday",
+  "moment": "foam_crown",
+  "season": "winter",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "deep",
+  "expr": "knowing_smirk",
+  "preset": "pin_strap",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist",
+  "wtouch": [
+   "metal_cuff_tail",
+   "headset"
+  ],
+  "wcol": true,
+  "wdet": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "shien_mecha_kr_game_gloss_casual3.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — an elven tactical command pilot of the coastal forests, a strategist who reads heat and weather and paints false worlds with light, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: an open-air hot spring among steaming rocks inside a terraformed colony dome, the curved glass sky high overhead.\nSeason: winter — cold, crisp air, breath showing in the cold.\nTime of day: midday — bright, even daylight; light glittering off the water, dappling her skin.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: a soft crown of bath foam sits on top of her head.\nOutfit: a one-piece swimsuit with long fabric ties wrapped twice around the waist and knotted at the back; styled with a textured crinkle swim fabric and a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — white, pale jade and gold, with orange-gold optical, pale-green eyes and coral-pink hair. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: swimwear is a colony-pool suit of smooth compression fabric with panel seams, colour-coded piping and a small magnetic clasp at the hip or neck. Small touches of her world: her hair in a sleek high ponytail held by a metal cuff and a thin headset band resting around her neck. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing with her back gently arched and her weight shifted onto one hip, shoulders eased back.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one finger hooks a shoulder strap and eases it down off her shoulder.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks into the camera.\nEXPRESSION: one corner of her mouth tugged up in a knowing smirk, eyes narrowed slightly.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a long sleeveless white sensor coat with feather-cut tails) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her long pointed ears stay exactly as in the attached image — long pointed elf ears showing through her hair, each fitted with a slim gold comm cuff with a tiny star-shaped status light.\nHEAD ORNAMENT: her headpiece from the attached image (a transparent visor band glowing with faint orange lines) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a command terminal shaped like a folding fan of white feather-shaped heat-sink fins on a gold spine) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset.",
+ "date": "2026-12-22",
+ "record": "records/shien/mecha-casual3.kr_game_gloss-ui.json",
+ "read": {
+  "usage": 168,
+  "otherWorlds": {
+   "fantasy": 0
+  }
+ },
+ "model": "image_gen",
+ "by": "gpt-session",
+ "sha256": "9d31939a06a82923d028dae903f224d4a2af6d4fab93bd240df5380072a478ae",
+ "registered": "2026-12-22"
+}
