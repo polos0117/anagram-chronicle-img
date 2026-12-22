@@ -1,0 +1,73 @@
+{
+ "atelier": "anagram",
+ "card": "domnawen",
+ "id": "domnawen",
+ "cut": "casual3",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss_25",
+ "ref": "domnawen_mecha_kr_game_gloss_25_main.webp",
+ "ref_sha256": "1ce6060ed89008266136029bf4d72a928c244f7acba509fc2f544fc7d0f6b62b",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "layer": "boyfriend_shirt"
+  },
+  "era": "now",
+  "place": "ow_domnawen_mecha_old_plaza",
+  "ofam": "swimwear",
+  "item": "sw_dive_mock",
+  "posture": "recline",
+  "support": "back_lounger",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "high",
+  "right": "prop",
+  "left": "prop",
+  "use": "cap_puton",
+  "legs": "",
+  "gaze": "at_prop",
+  "turn": "front",
+  "time": "commute_pm",
+  "event": "qt_raindrop_nose",
+  "season": "rainy",
+  "cityWeather": "drizzle",
+  "hair": "half_up",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "deep",
+  "expr": "surprised",
+  "preset": "recline_both",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "wrist",
+  "wtouch": [
+   "id_tag",
+   "shell_pouch"
+  ],
+  "wcol": true,
+  "vary": 3
+ },
+ "file": "domnawen_mecha_kr_game_gloss_25_casual3.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — a bear-eared warlord of the frontier mercenaries, who seized the old federal seat by force and rules it under watchful black lamps, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: the plaza of the old government quarter she took over — a hydraulic podium sunk into the paving, cracked monuments without inscriptions and orange surveillance lamps on tall poles.\nEVENT — the picture is about this instant, caught mid-way: a single raindrop has just landed on the tip of her nose — she is looking up at the grey sky, blinking, one palm turned up to feel for the next.\nSeason: the rainy weeks of early summer — warm, humid air.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nHair: her hair worn half-up, half-down — the top section tied back, the rest falling loose — same colour and length as the attached image.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a mock-neck swimsuit with long sleeves and a sculpted cut-out at the waist; styled with an oversized men's dress shirt thrown on over it, half-buttoned with the sleeves rolled, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — black iron, sand gold and ruby red, with dark orange lamp and violet, black hair and crimson eyes. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: swimwear is a colony-pool suit of smooth compression fabric with panel seams, colour-coded piping and a small magnetic clasp at the hip or neck. Small touches of her world: a dog-tag style ID pendant without readable text and a compact hard-shell sling pouch. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: raised brows, widened eyes with visible upper white, mouth open in a small round shape. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a long black-iron and gold armoured coat worn open over her shoulders like a cape) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nBODY: her round black bear ears and bear tail stay exactly as in the attached image — round black bear ears on top of her head, each fitted with a small ruby sensor clip, and a short black bear tail with a black-iron stabiliser ring.\nHEAD ORNAMENT: her headpiece from the attached image (a slim black-iron crown-band set with antenna spikes) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a short dagger with a black alloy hilt set with seven glowing) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset.",
+ "date": "2026-12-22",
+ "record": "records/domnawen/mecha-casual3.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 480,
+  "otherWorlds": {
+   "fantasy": 11
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "claude-session",
+ "sha256": "84796beb69bd4cb2702cb491656520a4dae362d60518cc006f0936e344875d45",
+ "registered": "2026-12-22"
+}
