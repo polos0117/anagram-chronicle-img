@@ -1,0 +1,74 @@
+{
+ "atelier": "anagram",
+ "card": "arsiyan",
+ "id": "arsiyan",
+ "cut": "casual7",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss_25",
+ "ref": "arsiyan_fantasy_kr_game_gloss_25_main.webp",
+ "ref_sha256": "4aa6bd2081f014989481356978e4d0b76c58d0de1e9b99a61507238a44120f94",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ul_night_market",
+  "ofam": "winter_knit",
+  "item": "wk_puffer_mini",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "stand_relaxed",
+  "gaze": "horizon",
+  "time": "commute_pm",
+  "season": "winter",
+  "cityWeather": "clear_cold",
+  "hair": "tied",
+  "light": "dappled",
+  "spot": "low_small",
+  "depth": "deep",
+  "situ": "waist_tied",
+  "expr": "",
+  "preset": "stand_rear_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "belt",
+  "wtouch": [
+   "moonstone",
+   "ankle_boots"
+  ],
+  "wcol": true,
+  "vary": 3,
+  "placeParts": {
+   "core": "a crowded night market",
+   "layout": "in a corner by the parked carts",
+   "details": [
+    "strings of bare bulbs",
+    "people shoulder to shoulder"
+   ]
+  }
+ },
+ "file": "arsiyan_fantasy_kr_game_gloss_25_casual7.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a dragoon knight of the northern plains, a lancer who answers when she is called, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a crowded night market, in a corner by the parked carts — strings of bare bulbs and people shoulder to shoulder.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: a clear, icy-blue sky and sharp cold light.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nHair: her hair tied up in a loose bun or ponytail — same colour and length as the attached image, a few strands loose.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a cropped puffer jacket over a turtleneck, a wool mini skirt and over-the-knee socks; right now — she has slipped her outer layer off and tied it around her waist by its sleeves, leaving only the fitted inner top over her bare shoulders and arms, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — silver, white and clear blue, with clear blue eyes and silver-white hair. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. For this outfit: outerwear becomes a hooded wool mantle, a quilted jerkin or a hand-knitted cable jumper with horn toggles, over soft laced leather boots. Small touches of her world: a pendant of polished moonstone on a leather cord and soft lace-up leather ankle boots. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; back to the camera; camera at her eye level; seen from behind — her head, shoulders, back and hips all face away from the camera in one line, no twist at the waist; her face and chest are not shown, and any skin the outfit reveals shows only from behind (shoulders, open back, the backs of her legs); she is small in the lower part of the frame, the place rising above her; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — on the image's right side, since her back is to the camera.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — on the image's left side, since her back is to the camera.\nLEGS: weight even on both legs.\nGAZE: she looks toward the far distance.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a pair of silver pauldrons shaped like dragon wings) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nBODY: her white horse ears and a flowing white horse tail stay exactly as in the attached image — a pair of white horse ears on top of her head with silver ear cuffs and small sapphire drops, and a long flowing white horse tail bound with a silver ring and a blue ribbon.\nHEAD ORNAMENT: her headpiece from the attached image (a thin silver circlet set with a sapphire across her forehead) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a long silver spear with a slender leaf-shaped head and a blue tassel beneath it) appears only as one small accessory modelled on its shape and colours — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-22",
+ "record": "records/arsiyan/fantasy-casual7.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 216,
+  "otherWorlds": {}
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "claude-session",
+ "sha256": "02f200d3078d35437c8273cf4a5ff3d10701637ddbf57925c621d0ef6556f2da",
+ "registered": "2026-12-22"
+}
