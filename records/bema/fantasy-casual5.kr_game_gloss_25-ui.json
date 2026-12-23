@@ -1,0 +1,94 @@
+{
+ "atelier": "anagram",
+ "card": "bema",
+ "id": "bema",
+ "cut": "casual5",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss_25",
+ "ref": "bema_fantasy_kr_game_gloss_25_main.webp",
+ "ref_sha256": "53246f824f7f261f4d7f597a2bf4a9b5568b6126df0eff30ebce1ea5c147741d",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "amuse_coaster",
+  "ofam": "game_cosplay",
+  "item": "gc_crop_set__pt_sparkle_two",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "high",
+  "right": "rail",
+  "left": "hair_tuck",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_right",
+  "turn": "right",
+  "time": "dawn",
+  "season": "rainy",
+  "cityWeather": "downpour",
+  "light": "back",
+  "spot": "right_third",
+  "depth": "flat",
+  "situ": "strap",
+  "cosplay": {
+   "source": "game",
+   "game": "fate_grand_order",
+   "character": "Tristan",
+   "cut": "crop_set",
+   "round": 1,
+   "outfit": {
+    "key": "gc_crop_set__pt_sparkle_two",
+    "design": "party.pt_sparkle_two",
+    "ko": "반짝이 크롭 투피스",
+    "en": "a sparkling cropped top and matching high-waisted mini skirt set with block heels",
+    "features": [
+     "act_sequin",
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "party",
+     "item": "pt_sparkle_two"
+    }
+   }
+  },
+  "expr": "curious",
+  "preset": "rail_sky_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "bema_fantasy_kr_game_gloss_25_casual5.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a doe-eared shield of the faithful from the northern plains, youngest of three prophet sisters, who bears every burden like the great beam of a house, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: the cobbled plaza at the foot of a great carved-timber fairground coaster, its looping wooden track rising high behind and a painted railing at the exit gate, pennants overhead.\nSeason: the rainy weeks of early summer — warm, humid air.\nWeather: a heavy downpour — warm rain bouncing off every surface.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Tristan from Fate/Grand Order, reinterpreted as a sparkling cropped top and matching high-waisted mini skirt set with block heels; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Tristan's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the right of the frame; head turned so the tip of her nose points toward the right of the frame; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one hand tucks hair behind her ear.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the right of the frame.\nEXPRESSION: one brow raised higher, eyes wide and attentive, lips slightly parted.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nBODY: her large chestnut elk ears and a stubby chestnut tail stay exactly as in the attached image — large, broad elk ears of dark chestnut fur on top of her head, each with a copper ring, and a short, stubby chestnut tail; no antlers.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-23",
+ "record": "records/bema/fantasy-casual5.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 1080,
+  "otherWorlds": {
+   "mecha": 0
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "api",
+ "generation": {
+  "cosplay": {
+   "source": "game",
+   "game": "fate_grand_order",
+   "character": "Tristan",
+   "cut": "crop_set"
+  }
+ },
+ "sha256": "8fd07921517847abfd90b68f07455722a0d878596a914c1e07bb97c6dd4062bb",
+ "registered": "2026-12-23"
+}

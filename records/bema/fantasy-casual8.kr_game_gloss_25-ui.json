@@ -1,0 +1,78 @@
+{
+ "atelier": "anagram",
+ "card": "bema",
+ "id": "bema",
+ "cut": "casual8",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss_25",
+ "ref": "bema_fantasy_kr_game_gloss_25_main.webp",
+ "ref_sha256": "53246f824f7f261f4d7f597a2bf4a9b5568b6126df0eff30ebce1ea5c147741d",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "crushed_velvet",
+   "acc": "round_glasses",
+   "pattern": "plain",
+   "placement": "contrast_trim"
+  },
+  "era": "now",
+  "place": "street_shop",
+  "ofam": "gothic",
+  "item": "gt_harness_mini",
+  "posture": "reach_up",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "reach_high",
+  "left": "natural",
+  "use": "",
+  "legs": "tiptoe",
+  "gaze": "window",
+  "turn": "right",
+  "time": "dawn",
+  "season": "spring",
+  "hair": "twin_tails",
+  "light": "dappled",
+  "spot": "right_third",
+  "depth": "layered",
+  "view": "foreground",
+  "color": "earth",
+  "shade": "olive",
+  "expr": "half_smile",
+  "preset": "reach_shelf",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "bag",
+  "hide": true,
+  "wtouch": [
+   "rune_cuff",
+   "satchel"
+  ],
+  "wdet": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "bema_fantasy_kr_game_gloss_25_casual8.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a doe-eared shield of the faithful from the northern plains, youngest of three prophet sisters, who bears every burden like the great beam of a house, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a small curiosity shop — potions, books or potted herbs — with crowded wooden shelves.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nHair: her hair in two low, loose twin tails — same colour and length as the attached image.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a fitted long-sleeve mini dress with a strappy body harness and platform boots — in muted olive green with a contrasting trim at the neckline and hems; the outfit colour reads clearly at first glance; styled with crushed velvet with a soft broken sheen and thin round wire-rimmed glasses, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. For this outfit: dresses are cut from silk, velvet or brocade, with a laced back, embroidered vines along the hems and a jewelled girdle at the waist. Small touches of her world: a leather wrist cuff stamped with a small rune and a shoulder satchel of tooled leather. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing close to a high shelf or line, reaching up to it.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: one arm reaches up, the hand on the shelf or line above her head.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks out of the window.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (white steel pauldrons engraved with woodgrain) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a broad shepherd's hood hides her large elk ears and a thick wool cloak falls over her stubby tail. Her large chestnut elk ears and a stubby chestnut tail stay tucked away out of sight except one small giveaway: the soft edge of one big ear pushing the hood out of shape. The people around her notice nothing.\nHEAD ORNAMENT: her headpiece from the attached image (copper rings shaped like oak leaves in her hair) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a tall staff of pale wood with nine knotted joints banded in copper, each joint shining with warm light) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-23",
+ "record": "records/bema/fantasy-casual8.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 1080,
+  "otherWorlds": {
+   "mecha": 0
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "api",
+ "sha256": "3ed53e0a17a304f03493bd02f870b2b728743351205fffdb052bc18e8b3fb32d",
+ "registered": "2026-12-23"
+}
