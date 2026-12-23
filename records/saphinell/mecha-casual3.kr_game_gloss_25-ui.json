@@ -1,0 +1,83 @@
+{
+ "atelier": "anagram",
+ "card": "saphinell",
+ "id": "saphinell",
+ "cut": "casual3",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss_25",
+ "ref": "saphinell_mecha_kr_game_gloss_25_main.webp",
+ "ref_sha256": "443232e6d2c67261c3c2499e009895b3d386969f43ef45d10e225368ca70c7c9",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain",
+   "placement": "piping"
+  },
+  "era": "now",
+  "place": "wd_mecha_zero_g_pool",
+  "ofam": "swimwear",
+  "item": "swim_coverup",
+  "posture": "underwater_float",
+  "support": "underwater",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "reach",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "past_midnight",
+  "moment": "wet_fringe",
+  "season": "winter",
+  "hair": "tucked",
+  "light": "top",
+  "spot": "right_third",
+  "depth": "deep",
+  "view": "glass_water",
+  "color": "pop",
+  "shade": "oat_emerald",
+  "expr": "serious",
+  "preset": "uw_glass_reach",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "wtouch": [
+   "shell_pouch",
+   "id_tag"
+  ],
+  "wdet": true,
+  "vary": 3,
+  "placeParts": {
+   "core": "a zero-g swimming sphere, a great floating globe of water in a padded white chamber",
+   "layout": "on a handrail ring around the globe",
+   "details": [
+    "floating droplets drifting free",
+    "water bottles in a net"
+   ]
+  }
+ },
+ "file": "saphinell_mecha_kr_game_gloss_25_casual3.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — an upright operations strategist who broke her own command key, a sage whose rejected plans keep running until the moment they are needed, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a zero-g swimming sphere, a great floating globe of water in a padded white chamber, on a handrail ring around the globe — floating droplets drifting free and water bottles in a net.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: a pool of light from above, the surroundings dimmer.\nSmall moment: her wet fringe clings to her forehead in loose strands.\nOutfit: swimwear under an open gauzy cover-up tied loosely at the hip — mostly oatmeal beige with one emerald-green piece or trim; the single accent piece stands out clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: swimwear is a colony-pool suit of smooth compression fabric with panel seams, colour-coded piping and a small magnetic clasp at the hip or neck. Small touches of her world: a compact hard-shell sling pouch and a dog-tag style ID pendant without readable text. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: floating fully underwater, suspended weightless in the clear water with her lips gently closed, hair and loose fabric drifting softly around her, a few small bubbles rising from her.\nSUPPORT: the water surrounds her completely — she hangs weightless below the surface, nothing else supports her.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head tilted slightly, her face turned a little toward the left of the frame; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; seen from outside the water: the camera looks in through a thick clear observation window set into the pool wall — its rounded frame edge shows at one side of the image, faint reflections lie on the glass, and she floats in the water beyond it, light rippling around her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand reaches gently toward the camera — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nGAZE: she looks into the camera.\nEXPRESSION: level lowered brow, steady unblinking eyes, mouth closed in a straight line, jaw set.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (rib-layered black shoulder armour with navy joint covers) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer body is fully human — no animal ears, tail, horns, wings or scale-flakes grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim silver comb in her braided hair) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a heavy command seal key with a bone-white handle, an abstract ochre lock emblem without letters shining at its tip) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, animal ears or a tail on her.",
+ "date": "2026-12-23",
+ "record": "records/saphinell/mecha-casual3.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 1128,
+  "otherWorlds": {
+   "fantasy": 0
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "api",
+ "sha256": "0cf7e7a3f3ac82057d97127b6a98b7752d2786a5b64f217e2a9c3b5c26e335d1",
+ "registered": "2026-12-23"
+}
