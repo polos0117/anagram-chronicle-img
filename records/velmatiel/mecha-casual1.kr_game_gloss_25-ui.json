@@ -1,0 +1,76 @@
+{
+ "atelier": "anagram",
+ "card": "velmatiel",
+ "id": "velmatiel",
+ "cut": "casual1",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss_25",
+ "ref": "velmatiel_mecha_kr_game_gloss_25_main.webp",
+ "ref_sha256": "7e3bfe1156d3e1522e74ec0232a92f84f6497918f23a2e1744974c9b56551810",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "fit": "bodycon",
+   "acc": "hair_ribbon"
+  },
+  "era": "now",
+  "place": "ow_velmatiel_mecha_canal_market",
+  "ofam": "gothic",
+  "item": "gt_poet_shirt",
+  "posture": "stand_arch",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "stretch_overhead",
+  "left": "stretch_overhead",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "night_out",
+  "moment": "bubbles_float",
+  "season": "spring",
+  "hair": "tucked",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "deep",
+  "denier": "d60",
+  "lifeMust": true,
+  "expr": "sensual",
+  "preset": "pin_stretch",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "hide": true,
+  "wtouch": [
+   "matte_flick",
+   "planet_pin"
+  ],
+  "wcol": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "velmatiel_mecha_kr_game_gloss_25_casual1.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — a stoat-eared formation commander of the northern plains, a hook-lance pilot whose squadron changes shape faster than any forecast, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a crowded evening market along a covered service canal in Selithen — grill smoke, folding stools, strings of work lamps and delivery boats sliding past.\nSeason: spring — soft air, new leaves and blossoms.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: soap bubbles drift through the air in front of her.\nOutfit: a billowing ruffled poet shirt with a laced waist cincher over slim leggings; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 60-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 40-denier compression-knit; shorts, skirts, leather and other heavy materials stay opaque; styled with a close, body-hugging bodycon fit and a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — navy and silver as the main colours, with small accents of royal purple stripe and pale gold edging, white link, rose eyes and olive-green hair. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: dresses are station-gala wear — satin-finish technical fabric with geometric panel seams, a metallic shoulder piece and a thin light line along the hem. Small touches of her world: a clean matte finish and a thin coloured eyeliner flick and a small colony pin shaped like a ringed planet, no letters. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing with her back gently arched and her weight shifted onto one hip, shoulders eased back.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, her face in profile too — only her eyes turn toward the camera, facing the left of the frame, so her own left side is toward the camera; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: both arms stretch high above her head, hands loosely clasped, in a long lazy stretch.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks into the camera.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (layered silver shoulder shields edged in pale gold) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a knitted crew hat hides her small stoat ears and a long utility coat falls over her slim tail. Her small rounded white stoat ears and a slim black-tipped white tail stay tucked away out of sight except one small giveaway: a small navy sensor clip glinting at the edge of the hat. The people around her notice nothing.\nHEAD ORNAMENT: her headpiece from the attached image (a slim silver visor band across her brow) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a variable-length assault lance with a folding ground-anchor hook beside its spearhead, a cable of white link light trailing from its haft) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset.",
+ "date": "2026-12-23",
+ "record": "records/velmatiel/mecha-casual1.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 1032,
+  "otherWorlds": {
+   "fantasy": 0
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "api",
+ "sha256": "128dbd3f415af160157d3c77a9177b5de30ffc409250e028d2b1ac56d89d85e5",
+ "registered": "2026-12-23"
+}
