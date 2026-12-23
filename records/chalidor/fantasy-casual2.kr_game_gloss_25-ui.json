@@ -1,0 +1,76 @@
+{
+ "atelier": "anagram",
+ "card": "chalidor",
+ "id": "chalidor",
+ "cut": "casual2",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss_25",
+ "ref": "chalidor_fantasy_kr_game_gloss_25_main.webp",
+ "ref_sha256": "3837ad991141cf1cf91cffe990ec3cb5f858ab3150f915ecb2850393e08f2581",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "hair_ribbon",
+   "pattern": "plain",
+   "placement": "bottom_only"
+  },
+  "era": "now",
+  "place": "ow_chalidor_fantasy_thenos_ford",
+  "ofam": "lingerie",
+  "item": "lg_jewel_bodychain",
+  "posture": "sit_edge",
+  "support": "hip_edge",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "prop",
+  "left": "edge_brace",
+  "use": "towel_hold",
+  "legs": "knees_together",
+  "gaze": "at_prop",
+  "turn": "right",
+  "time": "commute_pm",
+  "event": "cd_ford_veil",
+  "season": "summer",
+  "light": "dappled",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "foreground",
+  "color": "block",
+  "shade": "block_red",
+  "expr": "determined",
+  "preset": "edge_prop",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist",
+  "wtouch": [
+   "ankle_boots",
+   "dried_flower"
+  ],
+  "wdet": true,
+  "vary": 3
+ },
+ "file": "chalidor_fantasy_kr_game_gloss_25_casual2.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a crowned high noble of the old court, the stately leader of a league of eighteen banners, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: the river crossing at Thenos — a ferry landing of grey planks, tall reeds, a stone toll house and grain barges moored along the bank.\nEVENT — the picture is about this instant, caught mid-way: a gust off the river has torn a gauzy veil from her hair and she lunges after it toward the water, one hand snatching at the air.\nSeason: high summer — hot air and strong sunlight.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; light glittering off the water, dappling her skin.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a satin teddy layered with a delicate jewelled body chain at the neck and waist — colour-blocked in red, navy and white, bold separate panels of each; every colour reads clearly at first glance; styled with a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. For this outfit: lingerie is a silk-and-lace corselet set with ribbon lacing, embroidered flowers and tiny pearl buttons. Small touches of her world: soft lace-up leather ankle boots and a sprig of dried flowers tucked behind one ear. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: brows pulled down and in, hard steady eyes, jaw clenched, mouth a tight line. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (gold cord-and-tassel shoulder ornaments on a purple velvet gown) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer body is fully human — no animal ears, tail, horns, wings or scale-flakes grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHEAD ORNAMENT: her headpiece from the attached image (a pale gold crown with gold cords and pearls woven through her curls) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a sword worn at her hip, one hand resting on its gold hilt, the jewels of its scabbard glowing) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the ferrymen on the landing reach out with their poles — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-23",
+ "record": "records/chalidor/fantasy-casual2.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 960,
+  "otherWorlds": {
+   "mecha": 0
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "api",
+ "sha256": "bf54f05d384ed068a310461b211231aaf5a099c0bf25edd21b669af2c95534f2",
+ "registered": "2026-12-23"
+}
