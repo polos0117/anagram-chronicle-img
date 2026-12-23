@@ -1,0 +1,76 @@
+{
+ "atelier": "anagram",
+ "card": "ingela",
+ "id": "ingela",
+ "cut": "casual4",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss_25",
+ "ref": "ingela_mecha_kr_game_gloss_25_main.webp",
+ "ref_sha256": "f5e74601abd97aa79d264660153f8b524b46385f83c27326afb343e6f385eae7",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "hair_clip",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "ow_ingela_mecha_beacon_dock",
+  "ofam": "roleplay",
+  "item": "masquerade_costume",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "prop",
+  "use": "uke_strum",
+  "legs": "",
+  "gaze": "",
+  "turn": "right",
+  "time": "midday",
+  "event": "snow_fair",
+  "season": "winter",
+  "cityWeather": "snowfall",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "foreground",
+  "color": "mono",
+  "shade": "jet",
+  "expr": "calm",
+  "preset": "counter_work",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear",
+  "wtouch": [
+   "shell_pouch",
+   "headset"
+  ],
+  "wdet": true,
+  "vary": 3
+ },
+ "file": "ingela_mecha_kr_game_gloss_25_casual4.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — an elven lead ace of a wealthy northern combine, a banner pilot whose steady heartbeat calms every rookie in the line, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a floating beacon dock on a wide river — bobbing signal buoys, a tall mast, coiled mooring lines and barges sliding past.\nEVENT — the picture is about this instant, caught mid-way: at the first-snow fair she is holding a steaming cup in both hands close to her face, snowflakes catching in her hair, a lantern-lit stall glowing behind her.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: light snow falling through the cold air, frost on every edge.\nTime of day: midday — bright, even daylight; light glittering off the water, dappling her skin.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a masquerade costume with a feathered eye mask, a structured bodice and a full skirt — in solid jet black; the outfit colour reads clearly at first glance; styled with a small jewelled hair clip, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: costumes and uniforms are remade as fleet or colony uniforms — shoulder piping, rank-free chevron shapes, a collar tab and a magnetic belt, no real insignia. Small touches of her world: a compact hard-shell sling pouch and a thin headset band resting around her neck. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (white shoulder armour with gold edging) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her long pointed ears stay exactly as in the attached image — long pointed elf ears, each fitted with a pale gold comm cuff and a tiny rose status light.\nHEAD ORNAMENT: her headpiece from the attached image (gold triangular earrings) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a long command lance that opens a small canopy dome and projects a plain banner of purple light from its shaft) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset.",
+ "date": "2026-12-23",
+ "record": "records/ingela/mecha-casual4.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 1200,
+  "otherWorlds": {
+   "fantasy": 11
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "api",
+ "sha256": "682e88771043a5ed7d92196fa5c4b2d038d11e116be5280df81f3b6b4141b767",
+ "registered": "2026-12-23"
+}

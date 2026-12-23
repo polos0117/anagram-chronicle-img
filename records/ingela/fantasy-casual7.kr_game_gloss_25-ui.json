@@ -1,0 +1,72 @@
+{
+ "atelier": "anagram",
+ "card": "ingela",
+ "id": "ingela",
+ "cut": "casual7",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss_25",
+ "ref": "ingela_fantasy_kr_game_gloss_25_main.webp",
+ "ref_sha256": "7fb19a3c0662fe118e82afe32f7c9519a8f2f4e9399ad8dcb3788e7e472db4e2",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "bangles"
+  },
+  "era": "now",
+  "place": "ow_ingela_fantasy_banner_loft",
+  "ofam": "drape",
+  "item": "sea_nymph",
+  "posture": "reach_up",
+  "support": "none",
+  "frame": "full_body",
+  "body": "rear_3q",
+  "head": "turn_side",
+  "camera": "worm",
+  "right": "reach_high",
+  "left": "natural",
+  "use": "",
+  "legs": "stand_relaxed",
+  "gaze": "down",
+  "time": "dawn",
+  "season": "autumn",
+  "hair": "hairband",
+  "light": "back",
+  "spot": "right_third",
+  "depth": "layered",
+  "denier": "d60",
+  "situ": "sheer_light",
+  "expr": "sensual",
+  "preset": "shelf_rear",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "bag",
+  "worn": true,
+  "wtouch": [
+   "belt_pouch",
+   "gem_ring"
+  ],
+  "wcol": true,
+  "vary": 3
+ },
+ "file": "ingela_fantasy_kr_game_gloss_25_casual7.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — an elven first champion of a wealthy northern duchy, a banner knight whose laughter loosens the shoulders of frightened soldiers, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a banner-makers' loft — violet and gold cloth hanging from the beams, a floor covered in half-sewn pennants, tall ladders and needle boxes.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nHair: a soft hairband pushing her hair back from her face — same colour and length as the attached image.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a sea-nymph drape — iridescent chiffon wrapped around the body and knotted at the hip, with shell and pearl jewellery; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 60-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 40-denier fine silk; shorts, skirts, leather and other heavy materials stay opaque; styled with a few thin stacked bangles on one wrist; right now — strong light from behind passes through the thin outer fabric, so the outline of her figure shows as a soft silhouette inside it; the inner layer stays fully opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — white, pale gold and royal purple, with rosy motes of, leaf-green eyes and rose-pink hair. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. Small touches of her world: an embroidered belt pouch and a ring of twisted copper set with a small gem. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing close to a high shelf or line, reaching up to it.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters away from the camera; head turned to the side; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; her shoulders, chest and hips turn away from the camera together, no twist at the waist; her chest stays turned away; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right arm reaches up, the hand on the shelf or line above her head — her near arm, on the image's right side toward the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her far arm, on the image's left side, mostly hidden behind her body — at most its hand shows beside her hip.\nLEGS: weight even on both legs.\nGAZE: her eyes are lowered.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a violet cape and gold shoulder guards) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nBODY: her long pointed ears stay exactly as in the attached image — long pointed elf ears with pale gold earrings set with small purple gems.\nHEAD ORNAMENT: her headpiece from the attached image (a gold circlet with a violet gem at the brow) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a long lance carrying a plain purple banner without an emblem beneath a small tasselled canopy, its spearhead gleaming gold) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a violet cape and gold shoulder guards) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-23",
+ "record": "records/ingela/fantasy-casual7.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 1200,
+  "otherWorlds": {
+   "mecha": 0
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "api",
+ "sha256": "c76da49df24e3fb24f77f155b0e14fcd2d72485cfba7c4723dcd0a9687b0c2e4",
+ "registered": "2026-12-23"
+}

@@ -1,0 +1,71 @@
+{
+ "atelier": "anagram",
+ "card": "ingela",
+ "id": "ingela",
+ "cut": "casual4",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss_25",
+ "ref": "ingela_fantasy_kr_game_gloss_25_main.webp",
+ "ref_sha256": "7fb19a3c0662fe118e82afe32f7c9519a8f2f4e9399ad8dcb3788e7e472db4e2",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "hair_clip",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "greenhouse",
+  "ofam": "roleplay",
+  "item": "adult_maid",
+  "posture": "ladder_climb",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "low",
+  "right": "ladder_hold",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "window",
+  "turn": "front",
+  "time": "commute_am",
+  "moment": "flour_cheek",
+  "season": "winter",
+  "light": "top",
+  "spot": "left_third",
+  "depth": "flat",
+  "expr": "pensive",
+  "preset": "ladder_look_waist",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "wtouch": [
+   "dried_flower",
+   "satchel"
+  ],
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "ingela_fantasy_kr_game_gloss_25_casual4.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — an elven first champion of a wealthy northern duchy, a banner knight whose laughter loosens the shoulders of frightened soldiers, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a crystal-paned conservatory of a wizards' academy full of glowing plants, a wooden potting bench, stools and high shelves.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nLight direction: a pool of light from above, the surroundings dimmer.\nSmall moment: a light smudge of flour marks her cheek.\nOutfit: a black-and-white maid costume with a structured bodice, puffed sleeves and a full apron; styled with a small jewelled hair clip, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. For this outfit: costumes and uniforms are remade as guild or court dress — embroidered tabards, brocade sashes, leather harness straps and enamel badges, no modern insignia. Small touches of her world: a sprig of dried flowers tucked behind one ear and a shoulder satchel of tooled leather. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing two rungs up a short step ladder set against the high shelves, one foot on a higher rung, her weight leaning in toward them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one hand grips the ladder rail at shoulder height.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks out of the window.\nEXPRESSION: slightly furrowed brow, softened eyes, lips lightly pressed together.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a violet cape and gold shoulder guards) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nBODY: her long pointed ears stay exactly as in the attached image — long pointed elf ears with pale gold earrings set with small purple gems.\nHEAD ORNAMENT: her headpiece from the attached image (a gold circlet with a violet gem at the brow) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a long lance carrying a plain purple banner without an emblem beneath a small tasselled canopy, its spearhead gleaming gold) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-23",
+ "record": "records/ingela/fantasy-casual4.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 1200,
+  "otherWorlds": {
+   "mecha": 0
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "api",
+ "sha256": "7bd75a03e1a08947cfe964b23cd50907606ca0af7b97e0222564cb02499e80e5",
+ "registered": "2026-12-23"
+}
