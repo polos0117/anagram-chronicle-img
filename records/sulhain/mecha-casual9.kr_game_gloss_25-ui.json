@@ -1,0 +1,70 @@
+{
+ "atelier": "anagram",
+ "card": "sulhain",
+ "id": "sulhain",
+ "cut": "casual9",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss_25",
+ "ref": "sulhain_mecha_kr_game_gloss_25_main.webp",
+ "ref_sha256": "35901fea707d0fd7806627a64307588bb175abb0b991de015f17519c9d1bb39e",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wake_lake",
+  "ofam": "active",
+  "item": "archery_top",
+  "posture": "board_kneel",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "tilt",
+  "camera": "top",
+  "right": "paddle_both",
+  "left": "paddle_both",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_right",
+  "turn": "right",
+  "time": "night_out",
+  "moment": "sand_legs",
+  "season": "summer",
+  "cityWeather": "downpour",
+  "light": "side",
+  "spot": "low_small",
+  "depth": "deep",
+  "view": "foreground",
+  "expr": "nostalgic",
+  "preset": "paddle_kneel_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "neck",
+  "wtouch": [
+   "metal_cuff_tail",
+   "headset"
+  ],
+  "wcol": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "sulhain_mecha_kr_game_gloss_25_casual9.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — an elder elven quartermaster-minister of the fleet union, whose authority key can overrule even her sovereign's command, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a calm reservoir lake under a colony dome, a small white tow runabout trailing its towline through a long white wake, pine groves along the artificial shore.\nSeason: high summer — a hot, close night, the air still warm from the day.\nWeather: a heavy downpour — warm rain bouncing off every surface.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: a dusting of pale sand clings to her knees and calves.\nOutfit: a fitted archery top with an arm guard, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — white, crimson and gold with warm orange-amber, black hair with a silver streak and violet eyes. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: sportswear is a gym-deck kit — a compression layer with panel seams, a wrist-band monitor without readable text and grip-soled trainers. Small touches of her world: her hair in a sleek high ponytail held by a metal cuff and a thin headset band resting around her neck. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: kneeling on her paddleboard on calm water, sitting back a little on her heels, reaching forward with a long paddle.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; head tilted slightly; camera directly above her, looking straight down; she is small in the lower part of the frame, the place rising above her; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: both hands hold the long paddle, its blade dipping into the water beside the board.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the right of the frame.\nEXPRESSION: soft distant eyes, faint wistful half-smile, brows gently raised at the inner ends.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (tall angular shoulder plates painted with a gold sun disc) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nBODY: her long pointed ears stay exactly as in the attached image — long pointed elf ears, each fitted with a slim gold comm cuff hung with a tiny amber status light.\nHEAD ORNAMENT: her headpiece from the attached image (a slim gold data-visor band set across her brow like a circlet) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a tall authority key-rod) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset.",
+ "date": "2026-12-23",
+ "record": "records/sulhain/mecha-casual9.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 936,
+  "otherWorlds": {
+   "fantasy": 0
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "api",
+ "sha256": "4526202bff10791186c06124a0593623863bf6e4cd49bc101ddeade6120921bf",
+ "registered": "2026-12-23"
+}
