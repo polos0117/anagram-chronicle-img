@@ -1,0 +1,77 @@
+{
+ "atelier": "anagram",
+ "card": "whitesong",
+ "id": "whitesong",
+ "cut": "casual9",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss_25",
+ "ref": "whitesong_fantasy_kr_game_gloss_25_main.webp",
+ "ref_sha256": "b7cd31546cf22598dd3fe990a2cb2fc3b915450739640d0a012248a7d8df30d7",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ul_night_market",
+  "ofam": "bridal",
+  "item": "br_cape_veil",
+  "posture": "reach_up",
+  "support": "none",
+  "frame": "full_body",
+  "body": "rear_3q",
+  "head": "turn_side",
+  "camera": "floor",
+  "right": "reach_high",
+  "left": "natural",
+  "use": "",
+  "legs": "stand_relaxed",
+  "gaze": "down",
+  "time": "past_midnight",
+  "season": "summer",
+  "cityWeather": "downpour",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "flat",
+  "color": "pattern",
+  "shade": "lilac_stripe",
+  "expr": "wink",
+  "preset": "shelf_rear",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck",
+  "hide": true,
+  "wtouch": [
+   "gem_ring",
+   "dried_flower"
+  ],
+  "wdet": true,
+  "vary": 3,
+  "placeParts": {
+   "core": "a crowded night market",
+   "layout": "in a corner by the parked carts",
+   "details": [
+    "steaming food stalls",
+    "people shoulder to shoulder"
+   ]
+  }
+ },
+ "file": "whitesong_fantasy_kr_game_gloss_25_casual9.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a sylvan night-mist archer of the briar woods, a pursuer whose wine-dark haze keeps her prey forever within the sound of her bowstring, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a crowded night market, in a corner by the parked carts — steaming food stalls and people shoulder to shoulder.\nSeason: high summer — a hot, close night, the air still warm from the day.\nWeather: a heavy downpour — warm rain bouncing off every surface.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a clean column wedding gown with a beaded cape veil — in lilac-and-white stripes; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. For this outfit: dresses are cut from silk, velvet or brocade, with a laced back, embroidered vines along the hems and a jewelled girdle at the waist. Small touches of her world: a ring of twisted copper set with a small gem and a sprig of dried flowers tucked behind one ear. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing close to a high shelf or line, reaching up to it.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters away from the camera; head turned to the side; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; her shoulders, chest and hips turn away from the camera together, no twist at the waist; her chest stays turned away; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right arm reaches up, the hand on the shelf or line above her head — her near arm, on the image's right side toward the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her far arm, on the image's left side, mostly hidden behind her body — at most its hand shows beside her hip.\nLEGS: weight even on both legs.\nGAZE: her eyes are lowered.\nEXPRESSION: one eye closed in a playful wink while the other stays open and bright, one mouth corner lifted in a small smile, brows relaxed.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a violet half-mantle on one shoulder) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a deep hooded shawl hides the vine leaf and grapes in her hair and long wool mitts cover the woodgrain on her hands. Her a vine leaf and a tiny cluster of black grapes in her hair and faint woodgrain marks on the backs of her hands stay tucked away out of sight except one small giveaway: one curling green tendril slipping out along her cheek. The people around her notice nothing.\nHEAD ORNAMENT: her headpiece from the attached image (a black-iron grapevine hair ornament) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a huge war bow of black wood entwined with vines, a nocked arrow trailing wine-dark mist) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-23",
+ "record": "records/whitesong/fantasy-casual9.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 1224,
+  "otherWorlds": {
+   "mecha": 0
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "api",
+ "sha256": "16bdbf47338c6e1c2f21134b77d981e512bc9fb640e511d0c691ec749cac57e9",
+ "registered": "2026-12-23"
+}
