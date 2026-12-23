@@ -1,0 +1,72 @@
+{
+ "atelier": "anagram",
+ "card": "gedhoren",
+ "id": "gedhoren",
+ "cut": "casual8",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss_25",
+ "ref": "gedhoren_mecha_kr_game_gloss_25_main.webp",
+ "ref_sha256": "0cbd07c36fa2c1add9bf204f86a9d426e42e0ed76b5a937949c4b7f39d28a787",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "cuffed",
+   "acc": "sport_sunglasses"
+  },
+  "era": "now",
+  "place": "zoo_walk",
+  "ofam": "adventure",
+  "item": "cowgirl",
+  "posture": "jump_up",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "over_shoulder",
+  "camera": "floor",
+  "right": "wave",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_right",
+  "time": "past_midnight",
+  "season": "spring",
+  "cityWeather": "shower",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "flat",
+  "view": "foreground",
+  "expr": "gentle",
+  "preset": "jump_up_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "neck",
+  "worn": true,
+  "wtouch": [
+   "shell_pouch",
+   "planet_pin"
+  ],
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "gedhoren_mecha_kr_game_gloss_25_casual8.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — a doe-eared prophet of the plains' broadcast cult, a storm-calling herald whose signal tells the faithful that the sky itself will change, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: a leafy walkway inside a wildlife dome of the habitat ring, a low white wall and a smooth railing, giraffes and zebras grazing in a wide paddock under the artificial sky far behind.\nSeason: spring — soft air, new leaves and blossoms.\nWeather: a passing rain shower — wet ground shining and the air washed clean.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a cowgirl look — a cropped plaid shirt knotted under the bust, frayed denim shorts, a leather belt with a big buckle, cowboy boots and a cowboy hat; styled with the hems neatly cuffed and wraparound sport sunglasses, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: each piece is remade as off-duty crew wear in the same cut — seamless fitted knit, a soft-shell panel at the shoulder or hip, colour-coded piping and magnetic clasps instead of buttons. Small touches of her world: a compact hard-shell sling pouch and a small colony pin shaped like a ringed planet, no letters. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: caught at the top of a joyful jump, both feet off the ground and her knees tucked up behind her, hair lifting.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, facing the right of the frame, so her own right side is toward the camera; head turned back over her shoulder; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: one hand is raised beside her face, waving.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the right of the frame.\nEXPRESSION: softly lowered brows, warm relaxed eyes, faint closed-lip smile, no tension anywhere.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (rounded shoulder armour carrying short relay masts) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nBODY: her copper-brown deer ears and deer tail stay exactly as in the attached image — deer ears of reddish copper-brown fur on top of her head, each fitted with a slim gold antenna cuff, and a small white-tipped copper-brown deer tail; no antlers.\nHEAD ORNAMENT: her headpiece from the attached image (a yellow comm-band across her forehead fitted with a small lightning-shaped antenna) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a glowing data core) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (rounded shoulder armour carrying short relay masts) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Animals of this place appear only in the background — behind glass, fences or at a distance, at natural scale, never touching or merged with her.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset.",
+ "date": "2026-12-23",
+ "record": "records/gedhoren/mecha-casual8.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 984,
+  "otherWorlds": {
+   "fantasy": 0
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "api",
+ "sha256": "88309de23fc5820554bba13f10f06484092d9b2a87c542cf592bdd74f8d4af93",
+ "registered": "2026-12-23"
+}

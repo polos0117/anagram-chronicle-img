@@ -1,0 +1,72 @@
+{
+ "atelier": "anagram",
+ "card": "gedhoren",
+ "id": "gedhoren",
+ "cut": "casual2",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_game_gloss_25",
+ "ref": "gedhoren_fantasy_kr_game_gloss_25_main.webp",
+ "ref_sha256": "c7b7c3a683bcd43f94b970b0097e2cf8b5bd0f078aca3a35338e57a8f31d5067",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ow_gedhoren_fantasy_holy_well",
+  "ofam": "lingerie",
+  "item": "lg_highneck_bodysuit",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "prop",
+  "left": "natural",
+  "use": "star_lantern_carry",
+  "kind": "hold",
+  "legs": "walk_stride",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "commute_pm",
+  "event": "gh_ladle_line",
+  "season": "autumn",
+  "cityWeather": "shower",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "foreground",
+  "color": "twotone",
+  "shade": "choc_pink",
+  "expr": "soft_smile",
+  "preset": "mg_lantern",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck",
+  "wtouch": [
+   "ankle_boots",
+   "circlet"
+  ],
+  "vary": 3
+ },
+ "file": "gedhoren_fantasy_kr_game_gloss_25_casual2.webp",
+ "prompt": "Use the attached image as the reference — her high-fantasy world picture: the same adult woman — a doe-eared prophet of the wide northern plains, a storm-calling sage who proclaims that the sky itself will change, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them. Western medieval high fantasy only — no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: the holy well of Davester where the sick queue for blessed water — a carved stone basin, copper ladles on chains and wildflower offerings along the rim.\nEVENT — the picture is about this instant, caught mid-way: she is crouched at the rim of the holy well ladling blessed water into the cupped hands of a long queue, one deer ear tilted to hear each thanks.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a passing rain shower — wet ground shining and the air washed clean.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; light glittering off the water, dappling her skin.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a high-neck long-sleeve lace bodysuit with an opaque lined bust and a high-cut leg — in two clearly contrasting colours, chocolate brown and powder pink, each on its own piece or panel; both colours read clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. For this outfit: lingerie is a silk-and-lace corselet set with ribbon lacing, embroidered flowers and tiny pearl buttons. Small touches of her world: soft lace-up leather ankle boots and a thin circlet of braided silver wire. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (an ochre over-tabard embroidered with gold lightning) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nBODY: her deer ears and deer tail stay exactly as in the attached image — deer ears on top of her head with copper ear cuffs, and a small white deer tail; no antlers.\nHEAD ORNAMENT: her headpiece from the attached image (an ochre cloth band across her brow with a small copper lightning-bolt charm) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a great book of revelation held open, lightning rising from its pages, which bear no readable script) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the queue of townsfolk seen from behind waits patiently — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-23",
+ "record": "records/gedhoren/fantasy-casual2.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 984,
+  "otherWorlds": {
+   "mecha": 0
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "api",
+ "sha256": "4640f5586363a4cec9cd32b7fbe17c56cb88bc5c3fb198d1c0e3737f31372756",
+ "registered": "2026-12-23"
+}

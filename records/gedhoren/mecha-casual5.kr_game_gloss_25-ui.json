@@ -1,0 +1,93 @@
+{
+ "atelier": "anagram",
+ "card": "gedhoren",
+ "id": "gedhoren",
+ "cut": "casual5",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_game_gloss_25",
+ "ref": "gedhoren_mecha_kr_game_gloss_25_main.webp",
+ "ref_sha256": "0cbd07c36fa2c1add9bf204f86a9d426e42e0ed76b5a937949c4b7f39d28a787",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ow_gedhoren_mecha_suit_bay",
+  "ofam": "game_cosplay",
+  "item": "gc_mini_dress__sequin_mini",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "worm",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "stand_relaxed",
+  "gaze": "horizon",
+  "turn": "left",
+  "time": "commute_pm",
+  "season": "winter",
+  "light": "back",
+  "spot": "low_small",
+  "depth": "layered",
+  "situ": "sheer_light",
+  "cosplay": {
+   "source": "anime",
+   "game": "dc_justice_league",
+   "character": "Poison Ivy",
+   "cut": "mini_dress",
+   "round": 1,
+   "outfit": {
+    "key": "gc_mini_dress__sequin_mini",
+    "design": "evening.sequin_mini",
+    "ko": "스팽글 미니",
+    "en": "a sequined bodycon mini dress",
+    "features": [
+     "act_evening",
+     "act_sequin",
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "evening",
+     "item": "sequin_mini"
+    }
+   }
+  },
+  "expr": "lip_bite",
+  "preset": "worm_stand_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3
+ },
+ "file": "gedhoren_mecha_kr_game_gloss_25_casual5.webp",
+ "prompt": "Use the attached image as the reference — her science-fiction mecha world picture: the same adult woman — a doe-eared prophet of the plains' broadcast cult, a storm-calling herald whose signal tells the faithful that the sky itself will change, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Glossy Korean mobile-game character art with an elegant anime face, smooth dimensional shading, luminous color accents and refined hard-surface armor. Keep highlights selective and the figure sharply readable. Skin finish: a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them. Science fiction only — no medieval or fantasy dress, and no Chinese or East Asian architecture, dress, food or writing anywhere.\n\nPlace: the maintenance bay where her powered suit hangs open on a gantry — copper wiring exposed, the storm-wing back unit on a rack and sparks from a welding bench.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Poison Ivy from DC Comics, reinterpreted as a sequined bodycon mini dress; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — strong light from behind passes through the thin outer fabric, so the outline of her figure shows as a soft silhouette inside it; the inner layer stays fully opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Poison Ivy's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body turned three-quarters, her chest angled toward the left of the frame; head turned with her body, the tip of her nose pointing toward the left of the frame; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; she is small in the lower part of the frame, the place rising above her; a second space shows beyond her through an opening — a door, an arch or a window; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nLEGS: weight even on both legs.\nGAZE: she looks toward the far distance.\nEXPRESSION: lower lip caught lightly between her teeth, eyes half-lidded and steady.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nBODY: her copper-brown deer ears and deer tail stay exactly as in the attached image — deer ears of reddish copper-brown fur on top of her head, each fitted with a slim gold antenna cuff, and a small white-tipped copper-brown deer tail; no antlers.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset.",
+ "date": "2026-12-23",
+ "record": "records/gedhoren/mecha-casual5.kr_game_gloss_25-ui.json",
+ "read": {
+  "usage": 984,
+  "otherWorlds": {
+   "fantasy": 0
+  }
+ },
+ "model": "gpt-image-2.5-sunburst",
+ "by": "api",
+ "generation": {
+  "cosplay": {
+   "source": "anime",
+   "game": "dc_justice_league",
+   "character": "Poison Ivy",
+   "cut": "mini_dress"
+  }
+ },
+ "sha256": "daf3bf57c1da6881b97bf1efd1c67caf8a75941e1f7e3f161940d00cc25e5f8d",
+ "registered": "2026-12-23"
+}
